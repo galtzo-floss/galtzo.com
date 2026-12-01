@@ -4459,13 +4459,13 @@
   theme: family
   family_id: kettle-dev-family
   family_position: 15
-  github_stars: 1
-  total_downloads: 9906
+  github_stars: 2
+  total_downloads: 11803
   daily_downloads: 232
-  release_downloads: 799
+  release_downloads: 2638
   release_date: 2026/11/28
-  last_commit_on: 2026/11/28
-  last_scrape_at: '2026-11-29T12:34:38Z'
+  last_commit_on: 2026/11/30
+  last_scrape_at: '2026-12-01T05:04:27Z'
 - name: ast-crispr-toml
   description: "\U0001F9EC TOML table and dotted-key-path selectors and edit helpers
     for ast-crispr, backed by toml-merge."
