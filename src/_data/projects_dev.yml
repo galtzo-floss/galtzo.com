@@ -2167,14 +2167,14 @@
   - oauth
   - ruby
   docs_site: https://www.rubydoc.info/gems/auth-sanitizer/0.2.3
-  total_downloads: 21728338
+  total_downloads: 21774126
   daily_downloads: 152968
-  release_downloads: 1619055
+  release_downloads: 1646410
   release_date: 2026/10/25
   github_stars: 15
-  last_commit_on: 2026/12/04
+  last_commit_on: 2026/12/06
   status: active
-  last_scrape_at: '2026-12-06T00:37:27Z'
+  last_scrape_at: '2026-12-06T23:21:45Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/auth-sanitizer/blob/main/LICENSE.md
@@ -2204,14 +2204,14 @@
   - ruby
   - test
   docs_site: https://www.rubydoc.info/gems/turbo_tests2/3.2.3
-  total_downloads: 361522
+  total_downloads: 367519
   daily_downloads: 2602
-  release_downloads: 2751
-  release_date: 2026/12/05
-  github_stars: 15
-  last_commit_on: 2026/12/05
+  release_downloads: 2929
+  release_date: 2026/12/06
+  github_stars: 16
+  last_commit_on: 2026/12/06
   status: active
-  last_scrape_at: '2026-12-06T00:37:48Z'
+  last_scrape_at: '2026-12-06T23:22:04Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/turbo_tests2/blob/main/LICENSE.md
@@ -2475,14 +2475,14 @@
   - oauth
   - ruby
   docs_site: https://www.rubydoc.info/gems/anonymous_loader/0.1.3
-  total_downloads: 14803956
+  total_downloads: 14846941
   daily_downloads: 121557
-  release_downloads: 1627048
+  release_downloads: 1657459
   release_date: 2026/10/25
   github_stars: 2
-  last_commit_on: 2026/11/28
+  last_commit_on: 2026/12/06
   status: active
-  last_scrape_at: '2026-12-06T00:37:29Z'
+  last_scrape_at: '2026-12-06T23:21:48Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/anonymous_loader/blob/main/LICENSE.md
