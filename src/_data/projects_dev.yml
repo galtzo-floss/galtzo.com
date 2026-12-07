@@ -21,13 +21,13 @@
   - ruby
   docs_site:
   github_stars: 8
-  total_downloads: 4712
+  total_downloads: 4774
   daily_downloads: 6
-  release_downloads: 93
+  release_downloads: 145
   release_date: 2026/12/06
   last_commit_on: 2026/12/06
   status: active
-  last_scrape_at: '2026-12-06T09:32:16Z'
+  last_scrape_at: '2026-12-07T23:19:55Z'
   theme: family
   family_id: active-record
   family_position: 2
@@ -64,13 +64,13 @@
   github_stars: 12
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 63693
+  total_downloads: 63772
   daily_downloads: 14
-  release_downloads: 89
+  release_downloads: 138
   release_date: 2026/12/06
   last_commit_on: 2026/12/06
   status: active
-  last_scrape_at: '2026-12-06T09:32:24Z'
+  last_scrape_at: '2026-12-07T23:20:03Z'
   theme: family
   family_id: active-record
   family_position: 4
@@ -99,13 +99,13 @@
   - ruby
   docs_site:
   github_stars: 13
-  total_downloads: 324677
+  total_downloads: 324809
   daily_downloads: 46
-  release_downloads: 263611
+  release_downloads: 263729
   release_date: 2024/09/18
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-06T09:32:38Z'
+  last_scrape_at: '2026-12-07T23:20:17Z'
   theme: family
   family_id: active-record
   family_position: 5
@@ -144,7 +144,7 @@
   release_date: 2026/09/01
   last_commit_on: 2026/11/19
   status: active
-  last_scrape_at: '2026-12-06T09:32:40Z'
+  last_scrape_at: '2026-12-07T23:20:20Z'
   theme: family
   family_id: rubygems-bundler-family
   family_position: 10
@@ -182,13 +182,13 @@
   github_stars: 24
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 323717
+  total_downloads: 327830
   daily_downloads: 1190
-  release_downloads: 5426
-  release_date: 2026/12/05
-  last_commit_on: 2026/12/05
+  release_downloads: 3654
+  release_date: 2026/12/06
+  last_commit_on: 2026/12/06
   status: active
-  last_scrape_at: '2026-12-06T09:32:45Z'
+  last_scrape_at: '2026-12-07T23:20:24Z'
   theme: family
   family_id: rspec-family
   family_position: 1
@@ -217,13 +217,13 @@
   - shell
   docs_site:
   github_stars: 16
-  total_downloads: 40213
+  total_downloads: 40230
   daily_downloads: 10
-  release_downloads: 3535
+  release_downloads: 3541
   release_date: 2018/09/04
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-06T09:32:48Z'
+  last_scrape_at: '2026-12-07T23:20:27Z'
   theme: family
   family_id: miscellaneous
   family_position: 2
@@ -251,13 +251,13 @@
   - ruby
   docs_site:
   github_stars: 9
-  total_downloads: 11600
+  total_downloads: 11610
   daily_downloads: 3
-  release_downloads: 6507
+  release_downloads: 6516
   release_date: 2010/06/22
   last_commit_on: 2026/01/22
   status: active
-  last_scrape_at: '2026-12-06T09:32:51Z'
+  last_scrape_at: '2026-12-07T23:20:29Z'
   theme: family
   family_id: adoptable-family
   family_position: 7
@@ -287,7 +287,7 @@
   release_date:
   last_commit_on: 2021/12/07
   status: stale
-  last_scrape_at: '2026-12-06T09:30:23Z'
+  last_scrape_at: '2026-12-07T23:18:07Z'
   theme: family
   family_id: miscellaneous
   family_position: 4
@@ -317,7 +317,7 @@
   release_date:
   last_commit_on: 2021/12/07
   status: stale
-  last_scrape_at: '2026-12-06T09:30:27Z'
+  last_scrape_at: '2026-12-07T23:18:10Z'
   theme: family
   family_id: miscellaneous
   family_position: 5
@@ -574,14 +574,14 @@
   - rails
   - ruby
   docs_site: https://www.rubydoc.info/gems/cacheable_flash/1.0.0
-  total_downloads: 482090
+  total_downloads: 482177
   daily_downloads: 92
-  release_downloads: 193499
+  release_downloads: 193570
   release_date: 2017/04/11
   github_stars: 101
   last_commit_on: 2020/11/15
   status: archived
-  last_scrape_at: '2026-12-06T09:32:57Z'
+  last_scrape_at: '2026-12-07T23:20:35Z'
   theme: family
   family_id: archived-family
   family_position: 1
@@ -2613,14 +2613,14 @@
   - kettle
   - ruby
   docs_site: https://www.rubydoc.info/gems/kettle-ndjson/0.1.3
-  total_downloads: 135375
+  total_downloads: 139310
   daily_downloads: 1107
-  release_downloads: 653
+  release_downloads: 4306
   release_date: 2026/12/06
   github_stars: 3
   last_commit_on: 2026/12/06
   status: active
-  last_scrape_at: '2026-12-06T09:30:09Z'
+  last_scrape_at: '2026-12-07T23:17:52Z'
   licenses:
   - MIT
   license_url: https://github.com/kettle-dev/kettle-ndjson/blob/main/LICENSE.md
@@ -4249,15 +4249,15 @@
   docs_site: https://www.rubydoc.info/gems/kettle-jem-appraisals/0.1.7
   licenses:
   - AGPL-3.0-only
-  total_downloads: 5655
+  total_downloads: 5896
   daily_downloads: 26
-  release_downloads: 216
-  release_date: 2026/12/05
+  release_downloads: 208
+  release_date: 2026/12/06
   github_stars: 3
-  last_commit_on: 2026/12/05
+  last_commit_on: 2026/12/06
   status: active
   license_url: https://github.com/appraisal-rb/kettle-jem-appraisals/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-06T09:29:55Z'
+  last_scrape_at: '2026-12-07T23:17:38Z'
   theme: family
   family_id: kettle-dev-family
   family_position: 12
@@ -4284,15 +4284,15 @@
   docs_site: https://www.rubydoc.info/gems/rubocop-lts-ruby/0.1.6
   licenses:
   - MIT
-  total_downloads: 53190
+  total_downloads: 55585
   daily_downloads: 483
-  release_downloads: 28204
+  release_downloads: 30587
   release_date: 2026/10/22
   github_stars: 2
   last_commit_on: 2026/12/05
   status: active
   license_url: https://github.com/rubocop-lts/rubocop-lts-ruby/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-06T09:29:58Z'
+  last_scrape_at: '2026-12-07T23:17:42Z'
   theme: family
   family_id: rubocop-lts
   family_position: 17
@@ -4317,15 +4317,15 @@
   docs_site: https://www.rubydoc.info/gems/kettle-changelog/1.0.13
   licenses:
   - AGPL-3.0-only
-  total_downloads: 42141
+  total_downloads: 44392
   daily_downloads: 414
-  release_downloads: 172
+  release_downloads: 2303
   release_date: 2026/12/06
   github_stars: 3
   last_commit_on: 2026/12/06
   status: active
   license_url: https://github.com/kettle-dev/kettle-changelog/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-06T09:30:02Z'
+  last_scrape_at: '2026-12-07T23:17:45Z'
   theme: family
   family_id: kettle-dev-family
   family_position: 11
@@ -4354,15 +4354,15 @@
   docs_site: https://www.rubydoc.info/gems/kettle-paths/0.1.1
   licenses:
   - MIT
-  total_downloads: 2261
+  total_downloads: 2332
   daily_downloads: 60
-  release_downloads: 95
+  release_downloads: 146
   release_date: 2026/12/06
   github_stars: 3
   last_commit_on: 2026/12/06
   status: active
   license_url: https://github.com/kettle-dev/kettle-paths/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-06T09:30:05Z'
+  last_scrape_at: '2026-12-07T23:17:48Z'
   theme: family
   family_id: kettle-dev-family
   family_position: 13
@@ -4390,15 +4390,15 @@
   docs_site: https://www.rubydoc.info/gems/runtime_groups/0.1.3
   licenses:
   - MIT
-  total_downloads: 61928
+  total_downloads: 65897
   daily_downloads: 812
-  release_downloads: 1455
+  release_downloads: 5121
   release_date: 2026/12/06
   github_stars: 2
   last_commit_on: 2026/12/06
   status: active
   license_url: https://github.com/galtzo-floss/runtime_groups/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-06T09:30:12Z'
+  last_scrape_at: '2026-12-07T23:17:55Z'
   theme: family
   family_id: kettle-dev-family
   family_position: 14
@@ -4457,15 +4457,15 @@
   docs_site: https://www.rubydoc.info/gems/ast-crispr-toml/7.1.15
   licenses:
   - MIT
-  total_downloads: 11280
+  total_downloads: 11505
   daily_downloads: 251
-  release_downloads: 1127
+  release_downloads: 1273
   release_date: 2026/12/04
   github_stars: 20
-  last_commit_on: 2026/12/06
+  last_commit_on: 2026/12/07
   status: active
   license_url: https://github.com/structuredmerge/structuredmerge-ruby/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-06T09:30:15Z'
+  last_scrape_at: '2026-12-07T23:17:58Z'
   theme: family
   family_id: smorg-rb
   family_position: 29
@@ -4490,15 +4490,15 @@
   docs_site: https://www.rubydoc.info/gems/config-merge/7.1.15
   licenses:
   - MIT
-  total_downloads: 2056
+  total_downloads: 2082
   daily_downloads: 80
-  release_downloads: 123
+  release_downloads: 139
   release_date: 2026/12/04
   github_stars: 20
-  last_commit_on: 2026/12/06
+  last_commit_on: 2026/12/07
   status: active
   license_url: https://github.com/structuredmerge/structuredmerge-ruby/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-06T09:30:18Z'
+  last_scrape_at: '2026-12-07T23:18:01Z'
   theme: family
   family_id: smorg-rb
   family_position: 32
@@ -4522,15 +4522,15 @@
   docs_site: https://www.rubydoc.info/gems/ast-crispr-yaml-psych/7.1.15
   licenses:
   - MIT
-  total_downloads: 2251
+  total_downloads: 2277
   daily_downloads: 89
-  release_downloads: 136
+  release_downloads: 152
   release_date: 2026/12/04
   github_stars: 20
-  last_commit_on: 2026/12/06
+  last_commit_on: 2026/12/07
   status: active
   license_url: https://github.com/structuredmerge/structuredmerge-ruby/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-06T09:30:21Z'
+  last_scrape_at: '2026-12-07T23:18:04Z'
   theme: family
   family_id: smorg-rb
   family_position: 30
@@ -4555,21 +4555,21 @@
   docs_site:
   status: active
   github_stars: 101
-  total_downloads: 13410
-  daily_downloads: 44
-  release_downloads: 1
+  total_downloads: 13440
+  daily_downloads: 42
+  release_downloads: 4
   downloads_basis: lifetime
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/alef/blob/main/LICENSE
   release_date: 2026/12/06
-  last_commit_on: 2026/12/06
-  last_scrape_at: '2026-12-06T09:30:58Z'
+  last_commit_on: 2026/12/07
+  last_scrape_at: '2026-12-07T23:18:40Z'
   first_commit_by_person: https://github.com/xberg-io/alef/commit/166e0daad4d0078235f4ccf8c82f95fde3e8b938
   first_commit_by_person_on: 2026/07/21
 - name: tree-sitter-language-pack
   description: Core library for tree-sitter language pack - provides compiled parsers
-    for 371 languages
+    for 426 languages
   description_source: registry
   language: Rust
   ecosystem: cargo
@@ -4588,17 +4588,17 @@
   funding_sites: []
   docs_site:
   status: active
-  github_stars: 492
-  total_downloads: 316655
-  daily_downloads: 1893
-  release_downloads: 4066
+  github_stars: 493
+  total_downloads: 323392
+  daily_downloads: 1953
+  release_downloads: 468
   downloads_basis: lifetime
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
-  release_date: 2026/12/03
+  release_date: 2026/12/06
   last_commit_on: 2026/12/06
-  last_scrape_at: '2026-12-06T09:31:09Z'
+  last_scrape_at: '2026-12-07T23:18:49Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -4624,17 +4624,17 @@
   funding_sites: []
   docs_site:
   status: active
-  github_stars: 492
-  total_downloads: 3230
+  github_stars: 493
+  total_downloads: 3238
   daily_downloads: 9
-  release_downloads: 6
+  release_downloads: 8
   downloads_basis: lifetime
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
-  release_date: 2026/12/03
+  release_date: 2026/12/06
   last_commit_on: 2026/12/06
-  last_scrape_at: '2026-12-06T09:31:17Z'
+  last_scrape_at: '2026-12-07T23:18:59Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -4695,16 +4695,16 @@
   funding_sites: []
   docs_site:
   status: active
-  github_stars: 492
-  total_downloads: 67836
-  daily_downloads: 898
+  github_stars: 493
+  total_downloads: 69278
+  daily_downloads: 905
   downloads_basis: 18mo
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
   release_date: 2026/12/06
   last_commit_on: 2026/12/06
-  last_scrape_at: '2026-12-06T09:31:29Z'
+  last_scrape_at: '2026-12-07T23:19:08Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -4730,22 +4730,22 @@
   funding_sites: []
   docs_site:
   status: active
-  github_stars: 492
-  total_downloads: 13591
-  daily_downloads: 110
+  github_stars: 493
+  total_downloads: 13778
+  daily_downloads: 115
   downloads_basis: 18mo
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
   release_date: 2026/12/06
   last_commit_on: 2026/12/06
-  last_scrape_at: '2026-12-06T09:31:38Z'
+  last_scrape_at: '2026-12-07T23:19:18Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
   releaser: false
 - name: tree_sitter_language_pack
-  description: Pre-compiled tree-sitter grammars for 371 programming languages
+  description: Pre-compiled tree-sitter grammars for 426 programming languages
   description_source: registry
   language: Ruby
   ecosystem: rubygems
@@ -4764,17 +4764,17 @@
   funding_sites: []
   docs_site:
   status: active
-  github_stars: 492
-  total_downloads: 228305
+  github_stars: 493
+  total_downloads: 232979
   daily_downloads: 1167
-  release_downloads: 281
+  release_downloads: 162
   minimum_version: '3.3'
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
-  release_date: 2026/12/03
+  release_date: 2026/12/06
   last_commit_on: 2026/12/06
-  last_scrape_at: '2026-12-06T09:31:41Z'
+  last_scrape_at: '2026-12-07T23:19:21Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -4800,8 +4800,8 @@
   funding_sites: []
   docs_site:
   status: active
-  github_stars: 492
-  total_downloads: 12611
+  github_stars: 493
+  total_downloads: 12706
   daily_downloads: 61
   downloads_basis: lifetime
   licenses:
@@ -4809,7 +4809,7 @@
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
   release_date: 2026/12/06
   last_commit_on: 2026/12/06
-  last_scrape_at: '2026-12-06T09:31:51Z'
+  last_scrape_at: '2026-12-07T23:19:30Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -4835,7 +4835,7 @@
   funding_sites: []
   docs_site:
   status: active
-  github_stars: 492
+  github_stars: 493
   total_downloads: 23
   daily_downloads: 0
   downloads_basis: lifetime
@@ -4844,7 +4844,7 @@
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
   release_date: 2026/12/06
   last_commit_on: 2026/12/06
-  last_scrape_at: '2026-12-06T09:32:01Z'
+  last_scrape_at: '2026-12-07T23:19:43Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -4870,7 +4870,7 @@
   funding_sites: []
   docs_site:
   status: active
-  github_stars: 492
+  github_stars: 493
   total_downloads: 13737
   downloads_basis: lifetime
   licenses:
@@ -4878,7 +4878,7 @@
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
   release_date: 2026/12/06
   last_commit_on: 2026/12/06
-  last_scrape_at: '2026-12-06T09:32:13Z'
+  last_scrape_at: '2026-12-07T23:19:51Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
