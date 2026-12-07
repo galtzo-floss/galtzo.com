@@ -1,0 +1,46 @@
+<% feed = site.data.board_feed %>
+<% groups = feed && feed["groups"] %>
+<% if groups.is_a?(Array) && groups.any? %>
+  <%
+    board_groups = groups.map do |g|
+      {
+        "id" => g["id"],
+        "label" => g["label"],
+        "rows" => Array(g["entries"]).map do |e|
+          row = {
+            "label" => e["name"].to_s,
+            "value" => (e["metric_value"] || e["downloads_human"]).to_s
+          }
+          row["href"] = e["href"] if e["href"] && !e["href"].to_s.empty?
+          row
+        end
+      }
+    end
+    first_group = board_groups.first
+    fallback_rows = Array(first_group && first_group["rows"]).first(5)
+    payload_json = JSON.generate({ "groups" => board_groups }).gsub("</", '<\/')
+  %>
+  <div class="galtzo-header-board-slot">
+    <div class="galtzo-header-inner">
+      <flappy-board
+        class="flappy-theme-neon"
+        variant="full"
+        rows-per-page="5"
+        label="Galtzo FLOSS featured projects (as of <%= feed["snapshot_date"] %>)"
+      >
+        <ul class="galtzo-board-fallback" aria-label="<%= first_group["label"] %>">
+          <% fallback_rows.each do |row| %>
+            <li>
+              <% if row["href"] %>
+                <a href="<%= row["href"] %>"><%= row["label"] %> — <%= row["value"] %></a>
+              <% else %>
+                <span><%= row["label"] %> — <%= row["value"] %></span>
+              <% end %>
+            </li>
+          <% end %>
+        </ul>
+        <script type="application/json"><%== payload_json %></script>
+      </flappy-board>
+    </div>
+  </div>
+<% end %>
