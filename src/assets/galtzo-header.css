@@ -70,22 +70,49 @@
 
 .galtzo-header-bar {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
   gap: 0.65rem 1rem;
   padding: 0.65rem 0;
 }
 
-.galtzo-header-brand-group {
+.galtzo-header-menu {
   display: flex;
+  flex: 1 1 auto;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.75rem 1rem;
+  justify-content: space-between;
+  gap: 0.65rem 1rem;
   min-width: 0;
 }
 
+.galtzo-header-menu-toggle {
+  display: none;
+  appearance: none;
+  margin-left: auto;
+  padding: 0.35rem;
+  border: 1px solid var(--gh-border-strong);
+  border-radius: 0.4rem;
+  background: var(--gh-surface);
+  color: var(--gh-text);
+  line-height: 0;
+  cursor: pointer;
+}
+
+.galtzo-header-menu-toggle:hover {
+  background: var(--gh-surface-hover);
+}
+
+.galtzo-header-icon-close,
+.galtzo-header-menu-toggle[aria-expanded="true"] .galtzo-header-icon-open {
+  display: none;
+}
+
+.galtzo-header-menu-toggle[aria-expanded="true"] .galtzo-header-icon-close {
+  display: inline;
+}
+
 .galtzo-header-wordmark {
+  flex: none;
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
@@ -283,12 +310,48 @@
   outline-offset: 2px;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 720px) {
   .galtzo-header-inner {
     width: calc(100% - 1.25rem);
   }
   .galtzo-header-bar {
+    flex-wrap: wrap;
     padding: 0.5rem 0;
+  }
+  /* Collapse behind the menu button once the script has wired it up.
+     Without JavaScript the menu stays visible and wraps. */
+  .galtzo-header.has-menu-toggle .galtzo-header-menu-toggle {
+    display: inline-flex;
+  }
+  .galtzo-header.has-menu-toggle .galtzo-header-menu {
+    display: none;
+  }
+  .galtzo-header-menu {
+    flex-basis: 100%;
+  }
+  .galtzo-header.has-menu-toggle .galtzo-header-menu {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .galtzo-header.has-menu-toggle.is-menu-open .galtzo-header-menu {
+    display: flex;
+    padding: 0.25rem 0 0.5rem;
+    border-top: 1px solid var(--gh-border);
+  }
+  header.galtzo-header.has-menu-toggle .galtzo-header-menu nav.galtzo-header-nav {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  header.galtzo-header.has-menu-toggle .galtzo-header-menu nav.galtzo-header-nav a {
+    text-align: left;
+    padding: 0.6rem 0.65rem;
+    font-size: 1rem;
+  }
+  .galtzo-header-theme-switch {
+    align-self: flex-start;
+  }
+  .galtzo-header-board-slot {
+    padding: 0.35rem 0;
   }
 }
 
@@ -323,11 +386,11 @@ header.galtzo-header nav.galtzo-header-nav a {
 }
 
 .galtzo-board-fallback {
-  list-style: none;
   margin: 0;
   padding: 0.35rem 0.65rem;
-  display: grid;
-  gap: 0.25rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
   font-family: var(--gh-font-mono);
   font-size: 0.82rem;
   background: #10151b;
