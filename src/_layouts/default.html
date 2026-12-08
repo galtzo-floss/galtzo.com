@@ -28,11 +28,16 @@
   <% is_home = page.data['body_class'] == 'projects' || (page.respond_to?(:relative_url) && page.relative_url == '/') %>
   <header class="galtzo-header" role="banner">
     <div class="galtzo-header-inner galtzo-header-bar">
-      <div class="galtzo-header-brand-group">
-        <a class="galtzo-header-wordmark" href="/" aria-label="Galtzo FLOSS home">
-          <span class="galtzo-header-mark" aria-hidden="true">GF</span>
-          <span class="galtzo-header-title">Galtzo FLOSS</span>
-        </a>
+      <a class="galtzo-header-wordmark" href="/" aria-label="Galtzo FLOSS home">
+        <span class="galtzo-header-mark" aria-hidden="true">GF</span>
+        <span class="galtzo-header-title">Galtzo FLOSS</span>
+      </a>
+
+      <button type="button" class="galtzo-header-menu-toggle" aria-expanded="false" aria-controls="galtzo-header-menu" aria-label="Menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="galtzo-header-icon-open" d="M4 7h16M4 12h16M4 17h16"/><path class="galtzo-header-icon-close" d="M6 6l12 12M18 6L6 18"/></g></svg>
+      </button>
+
+      <div class="galtzo-header-menu" id="galtzo-header-menu">
         <nav class="galtzo-header-nav" aria-label="Primary navigation">
           <a href="/" class="<%= is_home ? 'is-active' : '' %>"<% if is_home %> aria-current="page"<% end %>>Projects</a>
           <a href="https://peterboling.com" rel="noopener">Blog</a>
@@ -42,12 +47,12 @@
           <a href="https://ruby.social/@galtzo" target="_blank" rel="noopener">Ruby.social</a>
           <a href="https://discord.gg/3qme4XHNKN" target="_blank" rel="noopener">Discord</a>
         </nav>
-      </div>
 
-      <div class="galtzo-header-theme-switch" role="group" aria-label="Color theme">
-        <button type="button" class="galtzo-header-theme-btn is-active" data-galtzo-theme-choice="system" aria-pressed="true">System</button>
-        <button type="button" class="galtzo-header-theme-btn" data-galtzo-theme-choice="light" aria-pressed="false">Light</button>
-        <button type="button" class="galtzo-header-theme-btn" data-galtzo-theme-choice="dark" aria-pressed="false">Dark</button>
+        <div class="galtzo-header-theme-switch" role="group" aria-label="Color theme">
+          <button type="button" class="galtzo-header-theme-btn is-active" data-galtzo-theme-choice="system" aria-pressed="true">System</button>
+          <button type="button" class="galtzo-header-theme-btn" data-galtzo-theme-choice="light" aria-pressed="false">Light</button>
+          <button type="button" class="galtzo-header-theme-btn" data-galtzo-theme-choice="dark" aria-pressed="false">Dark</button>
+        </div>
       </div>
     </div>
 

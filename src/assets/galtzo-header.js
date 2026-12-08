@@ -50,7 +50,40 @@
     updateButtons(mode);
   }
 
+  // Narrow screens collapse the nav and theme switch behind a menu button.
+  // CSS only collapses once this has run, so the menu stays usable without JS.
+  function initMenu() {
+    var header = document.querySelector(".galtzo-header");
+    var toggle = header && header.querySelector(".galtzo-header-menu-toggle");
+    var menu = header && header.querySelector(".galtzo-header-menu");
+    if (!toggle || !menu) return;
+
+    function setOpen(open) {
+      header.classList.toggle("is-menu-open", open);
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Menu");
+    }
+
+    toggle.addEventListener("click", function () {
+      setOpen(toggle.getAttribute("aria-expanded") !== "true");
+    });
+    header.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && header.classList.contains("is-menu-open")) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+    menu.addEventListener("click", function (ev) {
+      if (ev.target.closest && ev.target.closest("a")) setOpen(false);
+    });
+    document.addEventListener("click", function (ev) {
+      if (!header.contains(ev.target)) setOpen(false);
+    });
+    header.classList.add("has-menu-toggle");
+  }
+
   function init() {
+    initMenu();
     var mode = readMode();
     applyDoc(document, mode);
     syncIframe(mode);
