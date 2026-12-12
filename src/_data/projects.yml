@@ -2478,13 +2478,13 @@
   - shell
   docs_site:
   github_stars: 9463
-  total_downloads: 56491699
+  total_downloads: 56545838
   daily_downloads: 20019
-  release_downloads: 178863
+  release_downloads: 187585
   release_date: 2026/10/16
   last_commit_on: 2026/11/24
   status: active
-  last_scrape_at: '2026-12-10T20:15:02Z'
+  last_scrape_at: '2026-12-12T18:43:42Z'
   licenses:
   - MIT
   license_url: https://github.com/resque/resque/blob/master/LICENSE
@@ -2744,13 +2744,13 @@
   github_stars: 9
   gitlab_stars: 1
   codeberg_stars: 0
-  total_downloads: 592361
+  total_downloads: 595375
   daily_downloads: 741
-  release_downloads: 479568
+  release_downloads: 482483
   release_date: 2024/06/23
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-10T20:15:07Z'
+  last_scrape_at: '2026-12-12T18:43:45Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/rspec-block_is_expected/blob/main/LICENSE.txt
@@ -2838,13 +2838,13 @@
   github_stars: 17
   gitlab_stars: 1
   codeberg_stars: 0
-  total_downloads: 598565
+  total_downloads: 602375
   daily_downloads: 1050
-  release_downloads: 7958
+  release_downloads: 11261
   release_date: 2026/12/06
-  last_commit_on: 2026/12/06
+  last_commit_on: 2026/12/11
   status: active
-  last_scrape_at: '2026-12-10T20:15:11Z'
+  last_scrape_at: '2026-12-12T18:43:49Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/rspec-stubbed_env/blob/main/LICENSE.md
@@ -3448,17 +3448,17 @@
   github_stars: 12
   gitlab_stars: 0
   codeberg_stars: 1
-  total_downloads: 13865054
+  total_downloads: 13868642
   daily_downloads: 2005
-  release_downloads: 6921950
+  release_downloads: 6924749
   release_date: 2019/10/16
-  last_commit_on: 2026/12/04
+  last_commit_on: 2026/12/12
   status: active
-  last_scrape_at: '2026-12-10T20:15:17Z'
+  last_scrape_at: '2026-12-12T18:43:52Z'
   licenses:
   - Ruby
   - Apache Software License 2.0
-  license_url: https://github.com/ruby-openid/ruby-openid2/blob/main/LICENSE.md
+  license_url: https://github.com/ruby-openid/ruby-openid/blob/main/LICENSE.md
   owner: true
   releaser: true
 - name: ruby-openid2
@@ -3542,13 +3542,13 @@
   github_stars: 174
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 2835220
+  total_downloads: 2838579
   daily_downloads: 950
-  release_downloads: 495
+  release_downloads: 658
   release_date: 2026/12/06
-  last_commit_on: 2026/12/06
+  last_commit_on: 2026/12/11
   status: active
-  last_scrape_at: '2026-12-10T20:15:21Z'
+  last_scrape_at: '2026-12-12T18:43:55Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/sanitize_email/blob/main/LICENSE.md
@@ -3873,13 +3873,13 @@
   github_stars: 19
   gitlab_stars: 2
   codeberg_stars: 2
-  total_downloads: 142564482
+  total_downloads: 142843249
   daily_downloads: 191491
-  release_downloads: 2044073
+  release_downloads: 2181680
   release_date: 2026/10/25
-  last_commit_on: 2026/11/29
+  last_commit_on: 2026/12/11
   status: active
-  last_scrape_at: '2026-12-10T20:15:26Z'
+  last_scrape_at: '2026-12-12T18:43:59Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/snaky_hash/blob/main/LICENSE.md
@@ -3996,13 +3996,13 @@
   github_stars: 6
   gitlab_stars: 1
   codeberg_stars: 0
-  total_downloads: 428406
+  total_downloads: 430221
   daily_downloads: 558
-  release_downloads: 33162
+  release_downloads: 34578
   release_date: 2026/10/22
   last_commit_on: 2026/12/05
   status: active
-  last_scrape_at: '2026-12-10T20:15:30Z'
+  last_scrape_at: '2026-12-12T18:44:02Z'
   licenses:
   - MIT
   license_url: https://github.com/rubocop-lts/standard-rubocop-lts/blob/main/LICENSE.md
@@ -4309,13 +4309,13 @@
   github_stars: 22
   gitlab_stars: 1
   codeberg_stars: 0
-  total_downloads: 157952805
+  total_downloads: 158244697
   daily_downloads: 201603
-  release_downloads: 2195391
+  release_downloads: 2339472
   release_date: 2026/10/25
-  last_commit_on: 2026/11/28
+  last_commit_on: 2026/12/10
   status: active
-  last_scrape_at: '2026-12-10T20:15:35Z'
+  last_scrape_at: '2026-12-12T18:44:05Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/version_gem/blob/main/LICENSE.md
