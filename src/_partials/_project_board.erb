@@ -16,7 +16,9 @@
         stats = []
         stats << "#{e["downloads_human"]} DLS" if e["downloads_human"]
         stats << rank if e["position"]
-        stats << "SINCE #{e["first_release_date"].to_s[0, 4]}" if e["first_release_date"]
+        # Owner's own first commit; first_release_date predates them on inherited projects.
+        since = (e["first_commit_by_person_on"] || e["first_release_date"]).to_s[0, 4]
+        stats << "SINCE #{since}" unless since.empty?
         stats << e["role"].to_s if e["role"]
         href = e["href"].to_s
         { "name" => name, "href" => href.empty? ? nil : href, "stats" => stats }
