@@ -295,7 +295,7 @@ class ProjectUpdater
         changes.each_key { |f| field_changes[f] += 1 }
         emit_event('project_result', name: project['name'], ecosystem: project['ecosystem'], status: 'updated',
                    changed_count: changes.size, changes: changes)
-        sleep(@rate_limit_delay) # Rate limiting
+        sleep(@rate_limit_delay) unless @surgical_fields == ['daily_downloads'] # Rate limiting (ClickGems is batch-fetched)
       rescue => e
         error_msg = "#{project['name']}: #{e.message}"
         record_error(error_msg)
@@ -2271,23 +2271,40 @@ class ProjectUpdater
   def persist_targeted(file, entries, changed)
     content = File.read(file)
     original = YAML.safe_load(content, permitted_classes: [Date, Time], aliases: true) || []
-    count = 0
+
+    edits = []
+    seen = {}
     changed.each do |project|
       idx = original.index { |e| e['name'] == project['name'] && e['ecosystem'] == project['ecosystem'] }
       next unless idx
+      next if seen[idx]
 
+      seen[idx] = true
       entry = entries.find { |e| e['name'] == project['name'] && e['ecosystem'] == project['ecosystem'] }
       entry['minimum_version'] = entry['minimum_version'].to_s if entry.key?('minimum_version') && !entry['minimum_version'].nil?
       text = YAML.dump([entry]).sub(/\A---\n/, '')
-      target = Ast::Crispr::Yaml::Psych::Selectors.sequence_item(path: [], index: idx)
-      result = Ast::Crispr::Replace.result(content: content, target: target, replacement: text)
-      raise "ast-crispr replace failed for #{project['name']}: #{result.error}" unless result.success?
-
-      content = result.updated_content
-      count += 1
+      edits << [idx, text]
     end
-    File.write(file, content) if count.positive?
-    puts "\n💾 #{File.basename(file)}: #{count} entr#{count == 1 ? 'y' : 'ies'} rewritten via ast-crispr-yaml-psych"
+
+    count = edits.size
+    if count.positive?
+      doc = Psych.parse(content)
+      seq = doc&.root
+      raise "Expected top-level YAML sequence in #{file}" unless seq.is_a?(Psych::Nodes::Sequence)
+
+      lines = content.lines
+      edits.sort_by { |idx, _| -idx }.each do |idx, text|
+        node = seq.children[idx]
+        raise "Missing YAML sequence item at index #{idx} in #{file}" unless node
+
+        start_line = node.start_line
+        end_line = node.end_line
+        end_line += 1 if node.end_column.positive? && end_line < lines.length
+        lines[start_line...end_line] = text.lines
+      end
+      File.write(file, lines.join)
+    end
+    puts "\n💾 #{File.basename(file)}: #{count} entr#{count == 1 ? 'y' : 'ies'} rewritten structurally"
     emit_event('diagnostic', severity: 'info', message: "#{File.basename(file)}: #{count} entries rewritten structurally")
   end
 
