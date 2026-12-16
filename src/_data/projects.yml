@@ -2478,13 +2478,13 @@
   - shell
   docs_site:
   github_stars: 9464
-  total_downloads: 56657743
+  total_downloads: 56658325
   daily_downloads: 24062
-  release_downloads: 207491
+  release_downloads: 207563
   release_date: 2026/10/16
-  last_commit_on: 2026/11/24
+  last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-14T10:45:02Z'
+  last_scrape_at: '2026-12-16T14:46:41Z'
   licenses:
   - MIT
   license_url: https://github.com/resque/resque/blob/master/LICENSE
@@ -2744,13 +2744,13 @@
   github_stars: 9
   gitlab_stars: 1
   codeberg_stars: 0
-  total_downloads: 601917
+  total_downloads: 602165
   daily_downloads: 1121
-  release_downloads: 488985
+  release_downloads: 489233
   release_date: 2024/06/23
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-14T10:45:06Z'
+  last_scrape_at: '2026-12-16T14:46:45Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/rspec-block_is_expected/blob/main/LICENSE.txt
@@ -2838,13 +2838,13 @@
   github_stars: 17
   gitlab_stars: 1
   codeberg_stars: 0
-  total_downloads: 610221
+  total_downloads: 610482
   daily_downloads: 1685
-  release_downloads: 18242
+  release_downloads: 18498
   release_date: 2026/12/06
-  last_commit_on: 2026/12/13
+  last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-14T10:45:10Z'
+  last_scrape_at: '2026-12-16T14:46:49Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/rspec-stubbed_env/blob/main/LICENSE.md
@@ -3448,13 +3448,13 @@
   github_stars: 12
   gitlab_stars: 0
   codeberg_stars: 1
-  total_downloads: 13876983
+  total_downloads: 13877008
   daily_downloads: 2202
-  release_downloads: 6931096
+  release_downloads: 6931115
   release_date: 2019/10/16
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-14T10:45:14Z'
+  last_scrape_at: '2026-12-16T14:46:53Z'
   licenses:
   - Ruby
   - Apache Software License 2.0
@@ -3542,13 +3542,13 @@
   github_stars: 174
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 2843372
+  total_downloads: 2843385
   daily_downloads: 1568
   release_downloads: 1042
   release_date: 2026/12/06
-  last_commit_on: 2026/12/13
+  last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-14T10:45:17Z'
+  last_scrape_at: '2026-12-16T14:46:56Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/sanitize_email/blob/main/LICENSE.md
@@ -3843,7 +3843,7 @@
   owner: true
   releaser: true
 - name: snaky_hash
-  description: "\U0001F52E A Hashie::Mash joint to make #snakelife better"
+  description: "\U0001F40D A Hashie::Mash joint to make #snakelife better"
   description_source: registry
   language: Ruby
   ecosystem: rubygems
@@ -3873,13 +3873,13 @@
   github_stars: 19
   gitlab_stars: 2
   codeberg_stars: 2
-  total_downloads: 143477836
+  total_downloads: 143477419
   daily_downloads: 157716
-  release_downloads: 9014
-  release_date: 2026/10/25
-  last_commit_on: 2026/12/13
+  release_downloads: 8957
+  release_date: 2026/12/16
+  last_commit_on: 2026/12/16
   status: active
-  last_scrape_at: '2026-12-14T10:45:21Z'
+  last_scrape_at: '2026-12-16T14:47:00Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/snaky_hash/blob/main/LICENSE.md
@@ -3996,13 +3996,13 @@
   github_stars: 6
   gitlab_stars: 1
   codeberg_stars: 0
-  total_downloads: 434227
+  total_downloads: 434399
   daily_downloads: 929
-  release_downloads: 38366
+  release_downloads: 38537
   release_date: 2026/10/22
-  last_commit_on: 2026/12/13
+  last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-14T10:45:25Z'
+  last_scrape_at: '2026-12-16T14:47:03Z'
   licenses:
   - MIT
   license_url: https://github.com/rubocop-lts/standard-rubocop-lts/blob/main/LICENSE.md
@@ -4309,13 +4309,13 @@
   github_stars: 22
   gitlab_stars: 1
   codeberg_stars: 0
-  total_downloads: 158907710
+  total_downloads: 158907335
   daily_downloads: 165682
-  release_downloads: 10871
-  release_date: 2026/10/25
-  last_commit_on: 2026/12/13
+  release_downloads: 10824
+  release_date: 2026/12/16
+  last_commit_on: 2026/12/16
   status: active
-  last_scrape_at: '2026-12-14T10:45:28Z'
+  last_scrape_at: '2026-12-16T14:47:06Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/version_gem/blob/main/LICENSE.md
