@@ -25,10 +25,17 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - uses: ruby/setup-ruby@v1
+      - uses: appraisal-rb/setup-ruby-flash@v2
         with:
-          ruby-version: "4.0.9"
+          ruby-version: 'ruby'
           bundler-cache: true
+      - name: Cache kettle-jem API responses
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/kettle-jem
+          key: kettle-jem-cache-${{ github.run_id }}
+          restore-keys: |
+            kettle-jem-cache-
       - name: Install kettle-changelog (reads coverage from release headers)
         run: gem install kettle-changelog --no-document
       - name: Refresh
