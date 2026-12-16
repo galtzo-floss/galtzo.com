@@ -891,13 +891,13 @@
   - ruby
   docs_site:
   github_stars: 612
-  total_downloads: 14000983
+  total_downloads: 14009103
   daily_downloads: 11105
-  release_downloads: 21064
+  release_downloads: 22184
   release_date: 2026/11/30
   last_commit_on: 2026/11/30
   status: active
-  last_scrape_at: '2026-12-15T08:01:04Z'
+  last_scrape_at: '2026-12-16T22:25:52Z'
   theme: family
   family_id: rails-family
   family_position: 1
@@ -983,13 +983,13 @@
   github_stars: 509
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 7233632
+  total_downloads: 7236408
   daily_downloads: 8278
-  release_downloads: 2636
+  release_downloads: 2719
   release_date: 2026/12/06
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-15T08:01:08Z'
+  last_scrape_at: '2026-12-16T22:25:56Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/flag_shih_tzu/blob/main/LICENSE
@@ -1068,13 +1068,13 @@
   - ruby
   docs_site:
   github_stars: 94
-  total_downloads: 2999002
+  total_downloads: 2999533
   daily_downloads: 678
-  release_downloads: 6885
+  release_downloads: 7316
   release_date: 2026/12/06
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-15T08:01:11Z'
+  last_scrape_at: '2026-12-16T22:25:59Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/gem_bench/blob/main/LICENSE.md
@@ -2018,13 +2018,13 @@
   - test
   docs_site:
   github_stars: 166
-  total_downloads: 496805534
+  total_downloads: 496955943
   daily_downloads: 283301
-  release_downloads: 315241129
+  release_downloads: 315386889
   release_date: 2021/11/07
   last_commit_on: 2025/06/08
   status: stale
-  last_scrape_at: '2026-12-15T08:00:59Z'
+  last_scrape_at: '2026-12-16T22:25:46Z'
   theme: family
   family_id: miscellaneous
   family_position: 11
@@ -3581,13 +3581,13 @@
   - ruby
   docs_site:
   github_stars: 382
-  total_downloads: 1786692
+  total_downloads: 1786993
   daily_downloads: 620
-  release_downloads: 1394944
+  release_downloads: 1395227
   release_date: 2017/08/01
   last_commit_on: 2025/08/18
   status: stale
-  last_scrape_at: '2026-12-15T08:01:01Z'
+  last_scrape_at: '2026-12-16T22:25:49Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/seed_migration/blob/main/LICENSE.txt
@@ -6189,14 +6189,14 @@
   - oauth
   - ruby
   docs_site: https://www.rubydoc.info/gems/auth-sanitizer/0.2.3
-  total_downloads: 23186689
+  total_downloads: 23260160
   daily_downloads: 122962
-  release_downloads: 9336
-  release_date: 2026/10/25
+  release_downloads: 17161
+  release_date: 2026/12/16
   github_stars: 15
-  last_commit_on: 2026/12/14
+  last_commit_on: 2026/12/16
   status: active
-  last_scrape_at: '2026-12-15T08:00:53Z'
+  last_scrape_at: '2026-12-16T22:25:41Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/auth-sanitizer/blob/main/LICENSE.md
@@ -6228,14 +6228,14 @@
   - ruby
   - test
   docs_site: https://www.rubydoc.info/gems/turbo_tests2/3.2.3
-  total_downloads: 406687
+  total_downloads: 408052
   daily_downloads: 3329
-  release_downloads: 18011
+  release_downloads: 18621
   release_date: 2026/12/06
   github_stars: 16
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-15T08:01:14Z'
+  last_scrape_at: '2026-12-16T22:26:02Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/turbo_tests2/blob/main/LICENSE.md
@@ -6515,14 +6515,14 @@
   - oauth
   - ruby
   docs_site: https://www.rubydoc.info/gems/anonymous_loader/0.1.3
-  total_downloads: 16106297
+  total_downloads: 16173173
   daily_downloads: 103191
-  release_downloads: 9588
-  release_date: 2026/10/25
+  release_downloads: 17926
+  release_date: 2026/12/16
   github_stars: 2
-  last_commit_on: 2026/12/14
+  last_commit_on: 2026/12/16
   status: active
-  last_scrape_at: '2026-12-15T08:00:56Z'
+  last_scrape_at: '2026-12-16T22:25:43Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/anonymous_loader/blob/main/LICENSE.md
