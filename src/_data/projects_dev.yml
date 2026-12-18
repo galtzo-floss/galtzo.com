@@ -4430,12 +4430,12 @@
   family_id: kettle-dev-family
   family_position: 15
   github_stars: 3
-  total_downloads: 26301
+  total_downloads: 26348
   daily_downloads: 702
-  release_downloads: 1355
+  release_downloads: 1371
   release_date: 2026/12/15
   last_commit_on: 2026/12/15
-  last_scrape_at: '2026-12-17T21:33:12Z'
+  last_scrape_at: '2026-12-18T23:06:34Z'
 - name: ast-crispr-toml
   description: "\U0001F9EC TOML table and dotted-key-path selectors and edit helpers
     for ast-crispr, backed by toml-merge."
