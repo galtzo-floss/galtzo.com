@@ -612,14 +612,14 @@
   tags:
   - ruby
   docs_site: https://www.rubydoc.info/gems/yard-fence/0.8.2
-  total_downloads: 45094
+  total_downloads: 45145
   daily_downloads: 611
-  release_downloads: 8257
+  release_downloads: 8264
   release_date: 2026/12/06
   github_stars: 2
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-17T02:50:16Z'
+  last_scrape_at: '2026-12-18T01:02:33Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/yard-fence/blob/main/LICENSE.md
@@ -648,14 +648,14 @@
   tags:
   - ruby
   docs_site: https://www.rubydoc.info/gems/yaml-converter/0.1.0
-  total_downloads: 42294
+  total_downloads: 42332
   daily_downloads: 616
-  release_downloads: 8306
+  release_downloads: 8313
   release_date: 2026/12/06
   github_stars: 3
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-17T02:50:19Z'
+  last_scrape_at: '2026-12-18T01:02:37Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/yaml-converter/blob/main/LICENSE.md
@@ -681,14 +681,14 @@
   tags:
   - ruby
   docs_site: https://www.rubydoc.info/gems/yard-yaml/0.1.0
-  total_downloads: 32156
+  total_downloads: 32189
   daily_downloads: 319
-  release_downloads: 15778
+  release_downloads: 15788
   release_date: 2026/09/12
   github_stars: 3
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-17T02:50:23Z'
+  last_scrape_at: '2026-12-18T01:02:40Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/yard-yaml/blob/main/LICENSE.md
@@ -856,14 +856,14 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/tree_haver/5.0.5
-  total_downloads: 50275
+  total_downloads: 50532
   daily_downloads: 517
-  release_downloads: 239
+  release_downloads: 288
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/16
+  last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-17T02:50:25Z'
+  last_scrape_at: '2026-12-18T01:02:44Z'
   theme: family
   family_id: smorg-rb
   family_position: 22
