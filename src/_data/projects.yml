@@ -1663,13 +1663,13 @@
   github_stars: 668
   gitlab_stars: 5
   codeberg_stars: 0
-  total_downloads: 176885259
+  total_downloads: 176918689
   daily_downloads: 58641
-  release_downloads: 375340
+  release_downloads: 382475
   release_date: 2026/11/08
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-17T19:57:09Z'
+  last_scrape_at: '2026-12-18T08:45:55Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/oauth/blob/main/LICENSE.md
@@ -1708,13 +1708,13 @@
   github_stars: 7
   gitlab_stars: 1
   codeberg_stars: 1
-  total_downloads: 31437484
+  total_downloads: 31462328
   daily_downloads: 43049
-  release_downloads: 6214690
+  release_downloads: 6228080
   release_date: 2026/07/15
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-17T19:57:12Z'
+  last_scrape_at: '2026-12-18T08:45:59Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/oauth-tty/blob/main/LICENSE.md
@@ -1753,13 +1753,13 @@
   github_stars: 2178
   gitlab_stars: 24
   codeberg_stars: 2
-  total_downloads: 292363837
+  total_downloads: 292476436
   daily_downloads: 175305
-  release_downloads: 2030481
+  release_downloads: 2076149
   release_date: 2026/10/25
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-17T19:57:15Z'
+  last_scrape_at: '2026-12-18T08:46:02Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/oauth2/blob/main/LICENSE.md
@@ -1790,13 +1790,13 @@
   - security
   docs_site: https://omniauth-identity.galtzo.com
   github_stars: 364
-  total_downloads: 2501171
+  total_downloads: 2501708
   daily_downloads: 993
-  release_downloads: 31303
+  release_downloads: 31441
   release_date: 2026/07/15
   last_commit_on: 2026/12/11
   status: active
-  last_scrape_at: '2026-12-17T19:57:18Z'
+  last_scrape_at: '2026-12-18T08:46:05Z'
   licenses:
   - MIT
   license_url: https://github.com/omniauth/omniauth-identity/blob/main/LICENSE.md
@@ -1898,13 +1898,13 @@
   - security
   docs_site:
   github_stars: 147
-  total_downloads: 780138
+  total_downloads: 780214
   daily_downloads: 167
-  release_downloads: 8554
+  release_downloads: 8585
   release_date: 2026/07/14
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-17T19:57:21Z'
+  last_scrape_at: '2026-12-18T08:46:08Z'
   licenses:
   - MIT
   license_url: https://github.com/omniauth/omniauth-ldap/blob/main/LICENSE.md
@@ -1942,13 +1942,13 @@
   github_stars: 96
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 5032018
+  total_downloads: 5032705
   daily_downloads: 820
-  release_downloads: 123674
+  release_downloads: 123872
   release_date: 2025/06/08
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-17T19:57:25Z'
+  last_scrape_at: '2026-12-18T08:46:12Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-openid/omniauth-openid/blob/main/LICENSE.md
@@ -2187,13 +2187,13 @@
   github_stars: 5
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 8418406
+  total_downloads: 8419369
   daily_downloads: 1262
-  release_downloads: 4094012
+  release_downloads: 4094484
   release_date: 2014/01/20
   last_commit_on: 2026/12/15
   status: active
-  last_scrape_at: '2026-12-17T19:57:28Z'
+  last_scrape_at: '2026-12-18T08:46:15Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-openid/rack-openid/blob/master/LICENSE.md
@@ -8814,8 +8814,8 @@
   - type: GitHub
     url: https://github.com/xberg-io/tree-sitter-language-pack
     owner: xberg-io
-    total_downloads: 13707430
-    release_downloads: 37476
+    total_downloads: 13760001
+    release_downloads: 40848
   tags:
   - parsing
   - python
@@ -8827,12 +8827,12 @@
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
-  total_downloads: 92548209
-  daily_downloads: 199988
+  total_downloads: 92776956
+  daily_downloads: 197033
   downloads_basis: lifetime
   release_date: 2026/12/12
   last_commit_on: 2026/12/16
-  last_scrape_at: '2026-12-17T19:57:06Z'
+  last_scrape_at: '2026-12-18T08:45:51Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
