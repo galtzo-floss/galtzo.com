@@ -3364,13 +3364,13 @@
   docs_site: https://rubocop-lts.gitlab.io/
   github_stars: 6
   gitlab_stars: 1
-  total_downloads: 37551
+  total_downloads: 37581
   daily_downloads: 52
-  release_downloads: 860
+  release_downloads: 866
   release_date: 2026/10/22
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-18T01:01:31Z'
+  last_scrape_at: '2026-12-19T02:39:58Z'
   licenses:
   - MIT
   license_url: https://github.com/rubocop-lts/rubocop-ruby3_1/blob/main/LICENSE.md
@@ -3404,13 +3404,13 @@
   docs_site: https://rubocop-lts.gitlab.io/
   github_stars: 7
   gitlab_stars: 1
-  total_downloads: 305235
+  total_downloads: 305351
   daily_downloads: 694
-  release_downloads: 28819
+  release_downloads: 28904
   release_date: 2026/10/22
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-18T01:01:34Z'
+  last_scrape_at: '2026-12-19T02:40:01Z'
   licenses:
   - MIT
   license_url: https://github.com/rubocop-lts/rubocop-ruby3_2/blob/main/LICENSE.md
@@ -3493,13 +3493,13 @@
   github_stars: 12
   gitlab_stars: 0
   codeberg_stars: 1
-  total_downloads: 13645
+  total_downloads: 13678
   daily_downloads: 51
-  release_downloads: 10861
+  release_downloads: 10882
   release_date: 2024/09/25
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-18T01:01:38Z'
+  last_scrape_at: '2026-12-19T02:40:05Z'
   licenses:
   - Ruby
   - Apache Software License 2.0
@@ -3627,7 +3627,7 @@
   release_date: 2014/02/26
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-18T01:01:41Z'
+  last_scrape_at: '2026-12-19T02:40:07Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/sequential_file/blob/main/LICENSE.txt
@@ -3704,13 +3704,13 @@
   github_stars: 12
   gitlab_stars: 1
   codeberg_stars: 1
-  total_downloads: 1177
+  total_downloads: 1180
   daily_downloads: 15
-  release_downloads: 200
+  release_downloads: 201
   release_date: 2026/12/06
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-18T01:01:45Z'
+  last_scrape_at: '2026-12-19T02:40:10Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/shields-badge/blob/main/LICENSE.md
@@ -3744,13 +3744,13 @@
   - ruby
   docs_site:
   github_stars: 8
-  total_downloads: 31605
+  total_downloads: 31627
   daily_downloads: 23
   release_downloads: 13544
   release_date: 2021/11/15
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-18T01:01:49Z'
+  last_scrape_at: '2026-12-19T02:40:13Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/shiftable/blob/main/LICENSE.txt
@@ -3792,13 +3792,13 @@
   github_stars: 8
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 349670
+  total_downloads: 349963
   daily_downloads: 1537
-  release_downloads: 17704
+  release_downloads: 17856
   release_date: 2026/12/06
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-18T01:01:53Z'
+  last_scrape_at: '2026-12-19T02:40:16Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/silent_stream/blob/main/LICENSE.md
@@ -3836,7 +3836,7 @@
   release_date: 2026/02/04
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-18T01:01:57Z'
+  last_scrape_at: '2026-12-19T02:40:20Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/simple_column-scopes/blob/main/LICENSE.md
@@ -3911,13 +3911,13 @@
   - ruby
   docs_site:
   github_stars: 4
-  total_downloads: 1304
+  total_downloads: 1305
   daily_downloads: 11
-  release_downloads: 158
+  release_downloads: 159
   release_date: 2026/12/06
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-18T01:02:00Z'
+  last_scrape_at: '2026-12-19T02:40:23Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/spyke-connection_lambda/blob/main/LICENSE.md
@@ -3952,13 +3952,13 @@
     your deployed environments instead
   docs_site:
   github_stars: 7
-  total_downloads: 388060
+  total_downloads: 388171
   daily_downloads: 58
-  release_downloads: 202845
+  release_downloads: 202956
   release_date: 2017/05/31
   last_commit_on: 2025/08/04
   status: archived
-  last_scrape_at: '2026-12-18T01:02:03Z'
+  last_scrape_at: '2026-12-19T02:40:25Z'
   licenses:
   - MIT
   license_url: https://github.com/pboling/stackable_flash/blob/master/LICENSE
@@ -4049,7 +4049,7 @@
   release_date: 2015/08/24
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-18T01:02:07Z'
+  last_scrape_at: '2026-12-19T02:40:28Z'
   licenses:
   - MIT
   owner: true
@@ -4093,13 +4093,13 @@
   github_stars: 7
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 237075
+  total_downloads: 237348
   daily_downloads: 1521
-  release_downloads: 18672
+  release_downloads: 18794
   release_date: 2026/12/06
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-18T01:02:11Z'
+  last_scrape_at: '2026-12-19T02:40:32Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/stone_checksums/blob/main/LICENSE.md
@@ -4141,7 +4141,7 @@
   release_date: 2015/11/09
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-18T01:02:14Z'
+  last_scrape_at: '2026-12-19T02:40:34Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/strict_states/blob/main/LICENSE.txt
@@ -4217,13 +4217,13 @@
   - test
   docs_site: https://timecop-rspec.galtzo.com
   github_stars: 5
-  total_downloads: 184110
+  total_downloads: 184379
   daily_downloads: 1195
-  release_downloads: 17502
+  release_downloads: 17645
   release_date: 2026/12/06
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-18T01:02:17Z'
+  last_scrape_at: '2026-12-19T02:40:37Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/timecop-rspec/blob/main/LICENSE.md
@@ -4263,13 +4263,13 @@
   github_stars: 4
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 6147
+  total_downloads: 6159
   daily_downloads: 15
   release_downloads: 553
   release_date: 2025/10/21
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-18T01:02:23Z'
+  last_scrape_at: '2026-12-19T02:40:41Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/undrive_google/blob/main/LICENSE.md
@@ -4349,13 +4349,13 @@
   - security
   docs_site:
   github_stars: 59
-  total_downloads: 33190
+  total_downloads: 33192
   daily_downloads: 12
   release_downloads: 650
   release_date: 2026/07/15
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-18T01:02:26Z'
+  last_scrape_at: '2026-12-19T02:40:44Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/warden_oauth/blob/main/LICENSE.md
@@ -4380,11 +4380,11 @@
   - react
   - typescript
   docs_site:
-  github_stars: 3
+  github_stars: 4
   release_date:
   last_commit_on: 2025/12/17
   status: stale
-  last_scrape_at: '2026-12-18T01:02:30Z'
+  last_scrape_at: '2026-12-19T02:40:46Z'
   theme: family
   family_id: miscellaneous
   family_position: 15
@@ -4416,14 +4416,14 @@
   tags:
   - ruby
   docs_site: https://www.rubydoc.info/gems/yard-fence/0.8.2
-  total_downloads: 45204
+  total_downloads: 45380
   daily_downloads: 629
-  release_downloads: 8266
+  release_downloads: 8296
   release_date: 2026/12/06
   github_stars: 2
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-18T01:02:33Z'
+  last_scrape_at: '2026-12-19T02:40:50Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/yard-fence/blob/main/LICENSE.md
@@ -4454,14 +4454,14 @@
   tags:
   - ruby
   docs_site: https://www.rubydoc.info/gems/yaml-converter/0.1.0
-  total_downloads: 42356
+  total_downloads: 42417
   daily_downloads: 630
-  release_downloads: 8315
+  release_downloads: 8344
   release_date: 2026/12/06
   github_stars: 3
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-18T01:02:37Z'
+  last_scrape_at: '2026-12-19T02:40:52Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/yaml-converter/blob/main/LICENSE.md
@@ -4489,14 +4489,14 @@
   tags:
   - ruby
   docs_site: https://www.rubydoc.info/gems/yard-yaml/0.1.0
-  total_downloads: 32211
+  total_downloads: 32263
   daily_downloads: 340
-  release_downloads: 15791
+  release_downloads: 15823
   release_date: 2026/09/12
   github_stars: 3
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-18T01:02:40Z'
+  last_scrape_at: '2026-12-19T02:40:55Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/yard-yaml/blob/main/LICENSE.md
@@ -4527,14 +4527,14 @@
   - structuredmerge
   - tree-sitter
   docs_site: https://www.rubydoc.info/gems/tree_haver/5.0.5
-  total_downloads: 50609
+  total_downloads: 50788
   daily_downloads: 535
-  release_downloads: 317
+  release_downloads: 360
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-18T01:02:44Z'
+  last_scrape_at: '2026-12-19T02:40:59Z'
   theme: family
   family_id: smorg-rb
   family_position: 22
@@ -4569,14 +4569,14 @@
   - test
   - tree-sitter
   docs_site: https://www.rubydoc.info/gems/ast-merge/4.0.6
-  total_downloads: 50752
+  total_downloads: 50927
   daily_downloads: 476
-  release_downloads: 311
+  release_downloads: 354
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-18T07:13:09Z'
+  last_scrape_at: '2026-12-19T02:41:04Z'
   theme: family
   family_id: smorg-rb
   family_position: 1
@@ -4609,14 +4609,14 @@
   - ruby
   - templating
   docs_site: https://www.rubydoc.info/gems/token-resolver/1.0.2
-  total_downloads: 59415
+  total_downloads: 59540
   daily_downloads: 822
-  release_downloads: 1616
+  release_downloads: 1664
   release_date: 2026/12/15
   github_stars: 6
   last_commit_on: 2026/12/15
   status: active
-  last_scrape_at: '2026-12-18T07:13:12Z'
+  last_scrape_at: '2026-12-19T02:41:07Z'
   theme: family
   family_id: ast-merge
   family_position: 2
@@ -4652,14 +4652,14 @@
   - templating
   - tree-sitter
   docs_site: https://www.rubydoc.info/gems/bash-merge/2.0.6
-  total_downloads: 32418
+  total_downloads: 32525
   daily_downloads: 380
-  release_downloads: 192
+  release_downloads: 210
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-18T07:13:14Z'
+  last_scrape_at: '2026-12-19T02:41:09Z'
   theme: family
   family_id: smorg-rb
   family_position: 3
@@ -4693,14 +4693,14 @@
   - structuredmerge
   - templating
   docs_site: https://www.rubydoc.info/gems/commonmarker-merge/1.0.1
-  total_downloads: 13596
+  total_downloads: 13662
   daily_downloads: 126
-  release_downloads: 154
+  release_downloads: 162
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-18T07:13:16Z'
+  last_scrape_at: '2026-12-19T02:41:11Z'
   theme: family
   family_id: smorg-rb
   family_position: 6
@@ -4736,14 +4736,14 @@
   - templating
   - tree-sitter
   docs_site: https://www.rubydoc.info/gems/dotenv-merge/1.0.3
-  total_downloads: 31945
+  total_downloads: 32040
   daily_downloads: 373
-  release_downloads: 207
+  release_downloads: 226
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-18T07:13:19Z'
+  last_scrape_at: '2026-12-19T02:41:14Z'
   theme: family
   family_id: smorg-rb
   family_position: 7
@@ -4778,14 +4778,14 @@
   - templating
   - tree-sitter
   docs_site: https://www.rubydoc.info/gems/json-merge/1.1.2
-  total_downloads: 29699
+  total_downloads: 29792
   daily_downloads: 371
-  release_downloads: 186
+  release_downloads: 203
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-18T07:13:21Z'
+  last_scrape_at: '2026-12-19T02:41:16Z'
   theme: family
   family_id: smorg-rb
   family_position: 9
@@ -4821,14 +4821,14 @@
   - templating
   - tree-sitter
   docs_site: https://www.rubydoc.info/gems/jsonc-merge/1.0.1
-  total_downloads: 1160
+  total_downloads: 1162
   daily_downloads: 5
   release_downloads: 794
   release_date: 2026/02/19
   github_stars: 21
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-18T07:13:23Z'
+  last_scrape_at: '2026-12-19T02:41:18Z'
   theme: family
   family_id: ast-merge
   family_position: 8
@@ -4863,14 +4863,14 @@
   - templating
   - tree-sitter
   docs_site: https://www.rubydoc.info/gems/markdown-merge/1.0.3
-  total_downloads: 30634
+  total_downloads: 30755
   daily_downloads: 407
-  release_downloads: 219
+  release_downloads: 259
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-18T07:13:25Z'
+  last_scrape_at: '2026-12-19T02:41:21Z'
   theme: family
   family_id: smorg-rb
   family_position: 12
@@ -4904,14 +4904,14 @@
   - structuredmerge
   - templating
   docs_site: https://www.rubydoc.info/gems/markly-merge/1.0.0
-  total_downloads: 28773
+  total_downloads: 28909
   daily_downloads: 388
-  release_downloads: 219
+  release_downloads: 285
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-18T07:13:28Z'
+  last_scrape_at: '2026-12-19T02:41:23Z'
   theme: family
   family_id: smorg-rb
   family_position: 13
@@ -4943,14 +4943,14 @@
   - structuredmerge
   - templating
   docs_site: https://www.rubydoc.info/gems/prism-merge/2.0.4
-  total_downloads: 32988
+  total_downloads: 33101
   daily_downloads: 404
-  release_downloads: 204
+  release_downloads: 223
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-18T07:13:30Z'
+  last_scrape_at: '2026-12-19T02:41:25Z'
   theme: family
   family_id: smorg-rb
   family_position: 16
@@ -4983,14 +4983,14 @@
   - templating
   - yaml
   docs_site: https://www.rubydoc.info/gems/psych-merge/1.0.0
-  total_downloads: 27071
+  total_downloads: 27154
   daily_downloads: 365
-  release_downloads: 199
+  release_downloads: 216
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-18T07:13:32Z'
+  last_scrape_at: '2026-12-19T02:41:28Z'
   theme: family
   family_id: smorg-rb
   family_position: 17
@@ -6228,14 +6228,14 @@
   - ruby
   - test
   docs_site: https://www.rubydoc.info/gems/turbo_tests2/3.2.3
-  total_downloads: 410000
+  total_downloads: 410803
   daily_downloads: 3334
-  release_downloads: 19485
+  release_downloads: 19837
   release_date: 2026/12/06
   github_stars: 16
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-18T02:37:25Z'
+  last_scrape_at: '2026-12-19T02:41:02Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/turbo_tests2/blob/main/LICENSE.md
