@@ -612,14 +612,14 @@
   tags:
   - ruby
   docs_site: https://www.rubydoc.info/gems/yard-fence/0.8.2
-  total_downloads: 45400
+  total_downloads: 45461
   daily_downloads: 629
-  release_downloads: 8298
+  release_downloads: 8310
   release_date: 2026/12/06
   github_stars: 2
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-19T02:40:50Z'
+  last_scrape_at: '2026-12-20T01:29:39Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/yard-fence/blob/main/LICENSE.md
@@ -648,14 +648,14 @@
   tags:
   - ruby
   docs_site: https://www.rubydoc.info/gems/yaml-converter/0.1.0
-  total_downloads: 42433
+  total_downloads: 42486
   daily_downloads: 630
-  release_downloads: 8349
+  release_downloads: 8361
   release_date: 2026/12/06
   github_stars: 3
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-19T02:40:52Z'
+  last_scrape_at: '2026-12-20T01:29:42Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/yaml-converter/blob/main/LICENSE.md
@@ -681,14 +681,14 @@
   tags:
   - ruby
   docs_site: https://www.rubydoc.info/gems/yard-yaml/0.1.0
-  total_downloads: 32270
+  total_downloads: 32324
   daily_downloads: 340
-  release_downloads: 15826
+  release_downloads: 15840
   release_date: 2026/09/12
   github_stars: 3
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-19T02:40:55Z'
+  last_scrape_at: '2026-12-20T01:29:46Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/yard-yaml/blob/main/LICENSE.md
@@ -749,14 +749,14 @@
   - structuredmerge
   - test
   docs_site: https://www.rubydoc.info/gems/ast-merge/4.0.6
-  total_downloads: 50983
+  total_downloads: 51116
   daily_downloads: 476
-  release_downloads: 379
+  release_downloads: 491
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-19T02:41:04Z'
+  last_scrape_at: '2026-12-20T01:29:56Z'
   theme: family
   family_id: smorg-rb
   family_position: 1
@@ -856,14 +856,14 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/tree_haver/5.0.5
-  total_downloads: 50838
+  total_downloads: 50989
   daily_downloads: 535
-  release_downloads: 383
+  release_downloads: 496
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-19T02:40:59Z'
+  last_scrape_at: '2026-12-20T01:29:49Z'
   theme: family
   family_id: smorg-rb
   family_position: 22
@@ -926,14 +926,14 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/bash-merge/2.0.6
-  total_downloads: 32557
+  total_downloads: 32628
   daily_downloads: 380
-  release_downloads: 213
+  release_downloads: 268
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-19T02:41:09Z'
+  last_scrape_at: '2026-12-20T01:30:03Z'
   theme: family
   family_id: smorg-rb
   family_position: 3
@@ -1067,14 +1067,14 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/commonmarker-merge/1.0.1
-  total_downloads: 13700
+  total_downloads: 13718
   daily_downloads: 126
-  release_downloads: 164
+  release_downloads: 166
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/17
   status: active
-  last_scrape_at: '2026-12-19T02:41:11Z'
+  last_scrape_at: '2026-12-20T01:30:06Z'
   theme: family
   family_id: smorg-rb
   family_position: 6
@@ -1173,14 +1173,14 @@
   - ruby
   - test
   docs_site: https://www.rubydoc.info/gems/token-resolver/1.0.2
-  total_downloads: 59568
+  total_downloads: 59718
   daily_downloads: 822
-  release_downloads: 1689
+  release_downloads: 1805
   release_date: 2026/12/15
   github_stars: 6
   last_commit_on: 2026/12/15
   status: active
-  last_scrape_at: '2026-12-19T02:41:07Z'
+  last_scrape_at: '2026-12-20T01:30:00Z'
   theme: family
   family_id: ast-merge
   family_position: 2
@@ -2204,14 +2204,14 @@
   - ruby
   - test
   docs_site: https://www.rubydoc.info/gems/turbo_tests2/3.2.3
-  total_downloads: 410968
+  total_downloads: 411308
   daily_downloads: 3334
-  release_downloads: 19889
+  release_downloads: 20029
   release_date: 2026/12/06
   github_stars: 16
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-19T02:41:02Z'
+  last_scrape_at: '2026-12-20T01:29:53Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/turbo_tests2/blob/main/LICENSE.md
