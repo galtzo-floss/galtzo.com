@@ -2744,13 +2744,13 @@
   github_stars: 9
   gitlab_stars: 1
   codeberg_stars: 0
-  total_downloads: 603961
+  total_downloads: 603966
   daily_downloads: 1138
-  release_downloads: 490972
+  release_downloads: 490977
   release_date: 2024/06/23
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-19T21:37:03Z'
+  last_scrape_at: '2026-12-20T10:08:16Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/rspec-block_is_expected/blob/main/LICENSE.txt
@@ -2838,13 +2838,13 @@
   github_stars: 17
   gitlab_stars: 1
   codeberg_stars: 0
-  total_downloads: 613152
+  total_downloads: 613156
   daily_downloads: 1698
-  release_downloads: 20130
+  release_downloads: 20134
   release_date: 2026/12/06
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-19T21:37:06Z'
+  last_scrape_at: '2026-12-20T10:08:20Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/rspec-stubbed_env/blob/main/LICENSE.md
@@ -3448,13 +3448,13 @@
   github_stars: 12
   gitlab_stars: 0
   codeberg_stars: 1
-  total_downloads: 13885167
+  total_downloads: 13885195
   daily_downloads: 2126
-  release_downloads: 6936895
+  release_downloads: 6936910
   release_date: 2019/10/16
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-19T21:37:09Z'
+  last_scrape_at: '2026-12-20T10:08:23Z'
   licenses:
   - Ruby
   - Apache Software License 2.0
@@ -3542,13 +3542,13 @@
   github_stars: 174
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 2849658
+  total_downloads: 2849673
   daily_downloads: 1563
-  release_downloads: 1387
+  release_downloads: 1389
   release_date: 2026/12/06
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-19T21:37:12Z'
+  last_scrape_at: '2026-12-20T10:08:27Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/sanitize_email/blob/main/LICENSE.md
@@ -3873,13 +3873,13 @@
   github_stars: 19
   gitlab_stars: 2
   codeberg_stars: 2
-  total_downloads: 144049784
+  total_downloads: 144049729
   daily_downloads: 156682
-  release_downloads: 43038
+  release_downloads: 43029
   release_date: 2026/12/16
-  last_commit_on: 2026/12/17
+  last_commit_on: 2026/12/20
   status: active
-  last_scrape_at: '2026-12-19T21:37:15Z'
+  last_scrape_at: '2026-12-20T10:08:31Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/snaky_hash/blob/main/LICENSE.md
@@ -3996,13 +3996,13 @@
   github_stars: 6
   gitlab_stars: 1
   codeberg_stars: 0
-  total_downloads: 436111
+  total_downloads: 436114
   daily_downloads: 925
-  release_downloads: 39826
+  release_downloads: 39829
   release_date: 2026/10/22
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-19T21:37:18Z'
+  last_scrape_at: '2026-12-20T10:08:34Z'
   licenses:
   - MIT
   license_url: https://github.com/rubocop-lts/standard-rubocop-lts/blob/main/LICENSE.md
@@ -4309,13 +4309,13 @@
   github_stars: 22
   gitlab_stars: 1
   codeberg_stars: 0
-  total_downloads: 159495229
+  total_downloads: 159495172
   daily_downloads: 163826
-  release_downloads: 46245
+  release_downloads: 46233
   release_date: 2026/12/16
-  last_commit_on: 2026/12/17
+  last_commit_on: 2026/12/20
   status: active
-  last_scrape_at: '2026-12-19T21:37:21Z'
+  last_scrape_at: '2026-12-20T10:08:37Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/version_gem/blob/main/LICENSE.md
@@ -8738,8 +8738,8 @@
   - type: GitHub
     url: https://github.com/xberg-io/tree-sitter-language-pack
     owner: xberg-io
-    total_downloads: 13884957
-    release_downloads: 53679
+    total_downloads: 13917385
+    release_downloads: 58329
   tags:
   - parsing
   - rust
@@ -8751,13 +8751,13 @@
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
-  total_downloads: 416394
-  daily_downloads: 2744
-  release_downloads: 8378
+  total_downloads: 417740
+  daily_downloads: 2740
+  release_downloads: 9313
   downloads_basis: lifetime
   release_date: 2026/12/12
   last_commit_on: 2026/12/16
-  last_scrape_at: '2026-12-19T21:37:32Z'
+  last_scrape_at: '2026-12-20T10:08:47Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
