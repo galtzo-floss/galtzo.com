@@ -64,13 +64,13 @@
   github_stars: 12
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 64260
+  total_downloads: 64271
   daily_downloads: 45
-  release_downloads: 214
+  release_downloads: 218
   release_date: 2026/12/06
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-20T18:52:03Z'
+  last_scrape_at: '2026-12-22T01:53:22Z'
   theme: family
   family_id: active-record
   family_position: 4
@@ -99,13 +99,13 @@
   - ruby
   docs_site:
   github_stars: 13
-  total_downloads: 325933
+  total_downloads: 326400
   daily_downloads: 88
-  release_downloads: 264545
+  release_downloads: 264988
   release_date: 2024/09/18
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-20T18:52:15Z'
+  last_scrape_at: '2026-12-22T01:53:36Z'
   theme: family
   family_id: active-record
   family_position: 5
@@ -144,7 +144,7 @@
   release_date: 2026/09/01
   last_commit_on: 2026/12/16
   status: active
-  last_scrape_at: '2026-12-20T18:52:18Z'
+  last_scrape_at: '2026-12-22T01:53:39Z'
   theme: family
   family_id: rubygems-bundler-family
   family_position: 10
@@ -182,13 +182,13 @@
   github_stars: 24
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 347042
+  total_downloads: 347951
   daily_downloads: 1627
-  release_downloads: 20160
+  release_downloads: 20983
   release_date: 2026/12/06
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-20T18:52:21Z'
+  last_scrape_at: '2026-12-22T01:53:43Z'
   theme: family
   family_id: rspec-family
   family_position: 1
@@ -217,13 +217,13 @@
   - shell
   docs_site:
   github_stars: 16
-  total_downloads: 40517
+  total_downloads: 40521
   daily_downloads: 24
-  release_downloads: 3592
+  release_downloads: 3595
   release_date: 2018/09/04
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-20T18:52:24Z'
+  last_scrape_at: '2026-12-22T01:53:46Z'
   theme: family
   family_id: miscellaneous
   family_position: 2
@@ -251,13 +251,13 @@
   - ruby
   docs_site:
   github_stars: 9
-  total_downloads: 11649
+  total_downloads: 11654
   daily_downloads: 6
-  release_downloads: 6544
+  release_downloads: 6549
   release_date: 2010/06/22
   last_commit_on: 2026/01/22
   status: active
-  last_scrape_at: '2026-12-20T18:52:26Z'
+  last_scrape_at: '2026-12-22T01:53:48Z'
   theme: family
   family_id: adoptable-family
   family_position: 7
@@ -574,14 +574,14 @@
   - rails
   - ruby
   docs_site: https://www.rubydoc.info/gems/cacheable_flash/1.0.0
-  total_downloads: 483254
+  total_downloads: 483304
   daily_downloads: 75
-  release_downloads: 194393
+  release_downloads: 194428
   release_date: 2017/04/11
   github_stars: 101
   last_commit_on: 2020/11/15
   status: archived
-  last_scrape_at: '2026-12-20T18:52:31Z'
+  last_scrape_at: '2026-12-22T01:53:53Z'
   theme: family
   family_id: archived-family
   family_position: 1
@@ -4430,12 +4430,12 @@
   family_id: kettle-dev-family
   family_position: 15
   github_stars: 3
-  total_downloads: 26553
+  total_downloads: 26656
   daily_downloads: 693
-  release_downloads: 1508
+  release_downloads: 1586
   release_date: 2026/12/15
   last_commit_on: 2026/12/15
-  last_scrape_at: '2026-12-20T22:49:10Z'
+  last_scrape_at: '2026-12-22T01:55:05Z'
 - name: ast-crispr-toml
   description: "\U0001F9EC TOML table and dotted-key-path selectors and edit helpers
     for ast-crispr, backed by toml-merge."
