@@ -574,14 +574,14 @@
   - rails
   - ruby
   docs_site: https://www.rubydoc.info/gems/cacheable_flash/1.0.0
-  total_downloads: 483310
+  total_downloads: 483393
   daily_downloads: 75
-  release_downloads: 194434
+  release_downloads: 194485
   release_date: 2017/04/11
   github_stars: 101
   last_commit_on: 2020/11/15
   status: archived
-  last_scrape_at: '2026-12-22T01:53:53Z'
+  last_scrape_at: '2026-12-23T02:55:55Z'
   theme: family
   family_id: archived-family
   family_position: 1
@@ -4430,12 +4430,12 @@
   family_id: kettle-dev-family
   family_position: 15
   github_stars: 3
-  total_downloads: 27070
+  total_downloads: 27302
   daily_downloads: 693
-  release_downloads: 1973
+  release_downloads: 2171
   release_date: 2026/12/15
   last_commit_on: 2026/12/15
-  last_scrape_at: '2026-12-22T01:55:05Z'
+  last_scrape_at: '2026-12-23T02:57:06Z'
 - name: ast-crispr-toml
   description: "\U0001F9EC TOML table and dotted-key-path selectors and edit helpers
     for ast-crispr, backed by toml-merge."
