@@ -223,7 +223,7 @@
   release_date: 2018/09/04
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-22T22:27:23Z'
+  last_scrape_at: '2026-12-24T03:48:40Z'
   theme: family
   family_id: miscellaneous
   family_position: 2
@@ -251,13 +251,13 @@
   - ruby
   docs_site:
   github_stars: 9
-  total_downloads: 11655
+  total_downloads: 11658
   daily_downloads: 6
-  release_downloads: 6550
+  release_downloads: 6552
   release_date: 2010/06/22
   last_commit_on: 2026/01/22
   status: active
-  last_scrape_at: '2026-12-22T22:27:25Z'
+  last_scrape_at: '2026-12-24T03:48:43Z'
   theme: family
   family_id: adoptable-family
   family_position: 7
@@ -574,14 +574,14 @@
   - rails
   - ruby
   docs_site: https://www.rubydoc.info/gems/cacheable_flash/1.0.0
-  total_downloads: 483400
+  total_downloads: 483446
   daily_downloads: 76
-  release_downloads: 194492
+  release_downloads: 194536
   release_date: 2017/04/11
   github_stars: 101
   last_commit_on: 2020/11/15
   status: archived
-  last_scrape_at: '2026-12-23T02:55:55Z'
+  last_scrape_at: '2026-12-24T03:48:48Z'
   theme: family
   family_id: archived-family
   family_position: 1
@@ -4430,12 +4430,12 @@
   family_id: kettle-dev-family
   family_position: 15
   github_stars: 3
-  total_downloads: 27349
+  total_downloads: 28266
   daily_downloads: 713
-  release_downloads: 2195
+  release_downloads: 3073
   release_date: 2026/12/15
   last_commit_on: 2026/12/15
-  last_scrape_at: '2026-12-23T02:57:06Z'
+  last_scrape_at: '2026-12-24T03:50:08Z'
 - name: ast-crispr-toml
   description: "\U0001F9EC TOML table and dotted-key-path selectors and edit helpers
     for ast-crispr, backed by toml-merge."
