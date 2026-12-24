@@ -21,13 +21,13 @@
   - ruby
   docs_site:
   github_stars: 8
-  total_downloads: 4906
+  total_downloads: 4913
   daily_downloads: 18
-  release_downloads: 214
+  release_downloads: 217
   release_date: 2026/12/06
-  last_commit_on: 2026/12/14
+  last_commit_on: 2026/12/23
   status: active
-  last_scrape_at: '2026-12-22T22:26:57Z'
+  last_scrape_at: '2026-12-24T00:17:36Z'
   theme: family
   family_id: active-record
   family_position: 2
@@ -64,13 +64,13 @@
   github_stars: 12
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 64322
+  total_downloads: 64325
   daily_downloads: 46
-  release_downloads: 222
+  release_downloads: 224
   release_date: 2026/12/06
-  last_commit_on: 2026/12/14
+  last_commit_on: 2026/12/23
   status: active
-  last_scrape_at: '2026-12-22T22:27:04Z'
+  last_scrape_at: '2026-12-24T00:17:43Z'
   theme: family
   family_id: active-record
   family_position: 4
@@ -99,13 +99,13 @@
   - ruby
   docs_site:
   github_stars: 13
-  total_downloads: 326695
+  total_downloads: 326761
   daily_downloads: 110
-  release_downloads: 265267
+  release_downloads: 265332
   release_date: 2024/09/18
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-22T22:27:15Z'
+  last_scrape_at: '2026-12-24T00:17:55Z'
   theme: family
   family_id: active-record
   family_position: 5
@@ -140,11 +140,11 @@
   - license
   - shell
   docs_site:
-  github_stars: 319
+  github_stars: 318
   release_date: 2026/09/01
   last_commit_on: 2026/12/16
   status: active
-  last_scrape_at: '2026-12-22T22:27:17Z'
+  last_scrape_at: '2026-12-24T00:17:58Z'
   theme: family
   family_id: rubygems-bundler-family
   family_position: 10
@@ -182,13 +182,13 @@
   github_stars: 24
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 349293
+  total_downloads: 350500
   daily_downloads: 1669
-  release_downloads: 22051
+  release_downloads: 23194
   release_date: 2026/12/06
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-22T22:27:21Z'
+  last_scrape_at: '2026-12-24T00:18:02Z'
   theme: family
   family_id: rspec-family
   family_position: 1
@@ -287,7 +287,7 @@
   release_date:
   last_commit_on: 2021/12/07
   status: stale
-  last_scrape_at: '2026-12-22T22:25:33Z'
+  last_scrape_at: '2026-12-24T00:16:03Z'
   theme: family
   family_id: miscellaneous
   family_position: 4
@@ -317,7 +317,7 @@
   release_date:
   last_commit_on: 2021/12/07
   status: stale
-  last_scrape_at: '2026-12-22T22:25:35Z'
+  last_scrape_at: '2026-12-24T00:16:06Z'
   theme: family
   family_id: miscellaneous
   family_position: 5
@@ -2613,14 +2613,14 @@
   - kettle
   - ruby
   docs_site: https://www.rubydoc.info/gems/kettle-ndjson/0.1.3
-  total_downloads: 162619
+  total_downloads: 163951
   daily_downloads: 1912
-  release_downloads: 6850
+  release_downloads: 8135
   release_date: 2026/12/15
   github_stars: 3
   last_commit_on: 2026/12/15
   status: active
-  last_scrape_at: '2026-12-22T22:25:20Z'
+  last_scrape_at: '2026-12-24T00:15:52Z'
   licenses:
   - MIT
   license_url: https://github.com/kettle-dev/kettle-ndjson/blob/main/LICENSE.md
@@ -3559,7 +3559,7 @@
   licenses:
   - MIT
   license_url: https://github.com/structuredmerge/structuredmerge-rust/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T17:17:20Z'
+  last_scrape_at: '2026-12-24T00:14:49Z'
   daily_downloads: 0
   downloads_basis: lifetime
 - name: markdown-merge
@@ -3589,14 +3589,14 @@
   github_stars: 1
   last_commit_on: 2026/12/06
   status: archived
-  total_downloads: 8095
-  release_downloads: 2926
+  total_downloads: 8375
+  release_downloads: 3173
   release_date: 2026/12/10
   licenses:
   - MIT
   license_url: https://github.com/structuredmerge/structuredmerge-rust/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T17:17:23Z'
-  daily_downloads: 89
+  last_scrape_at: '2026-12-24T00:14:51Z'
+  daily_downloads: 92
   downloads_basis: lifetime
 - name: pest-toml-merge
   description: Pest TOML merge helpers for Structured Merge
@@ -3631,7 +3631,7 @@
   licenses:
   - MIT
   license_url: https://github.com/structuredmerge/structuredmerge-rust/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T17:17:26Z'
+  last_scrape_at: '2026-12-24T00:14:53Z'
   daily_downloads: 0
   downloads_basis: lifetime
 - name: plain-merge
@@ -3661,13 +3661,13 @@
   github_stars: 1
   last_commit_on: 2026/12/06
   status: archived
-  total_downloads: 98
-  release_downloads: 9
+  total_downloads: 99
+  release_downloads: 10
   release_date: 2026/12/10
   licenses:
   - MIT
   license_url: https://github.com/structuredmerge/structuredmerge-rust/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T17:17:28Z'
+  last_scrape_at: '2026-12-24T00:14:56Z'
   daily_downloads: 1
   downloads_basis: lifetime
 - name: pulldown-cmark-merge
@@ -3703,7 +3703,7 @@
   licenses:
   - MIT
   license_url: https://github.com/structuredmerge/structuredmerge-rust/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T17:17:31Z'
+  last_scrape_at: '2026-12-24T00:14:58Z'
   daily_downloads: 0
   downloads_basis: lifetime
 - name: ruby-merge
@@ -3733,14 +3733,14 @@
   github_stars: 1
   last_commit_on: 2026/12/06
   status: archived
-  total_downloads: 7986
-  release_downloads: 2921
+  total_downloads: 8264
+  release_downloads: 3166
   release_date: 2026/12/10
   licenses:
   - MIT
   license_url: https://github.com/structuredmerge/structuredmerge-rust/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T17:17:34Z'
-  daily_downloads: 88
+  last_scrape_at: '2026-12-24T00:15:01Z'
+  daily_downloads: 91
   downloads_basis: lifetime
 - name: rust-merge
   description: Rust syntax merge helpers for Structured Merge
@@ -3769,14 +3769,14 @@
   github_stars: 1
   last_commit_on: 2026/12/06
   status: archived
-  total_downloads: 7873
-  release_downloads: 2920
+  total_downloads: 8151
+  release_downloads: 3165
   release_date: 2026/12/10
   licenses:
   - MIT
   license_url: https://github.com/structuredmerge/structuredmerge-rust/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T17:17:36Z'
-  daily_downloads: 87
+  last_scrape_at: '2026-12-24T00:15:04Z'
+  daily_downloads: 91
   downloads_basis: lifetime
 - name: structuredmerge-toml-merge
   description: TOML merge helpers for Structured Merge
@@ -3805,14 +3805,14 @@
   github_stars: 1
   last_commit_on: 2026/12/06
   status: archived
-  total_downloads: 8103
-  release_downloads: 2929
+  total_downloads: 8382
+  release_downloads: 3175
   release_date: 2026/12/10
   licenses:
   - MIT
   license_url: https://github.com/structuredmerge/structuredmerge-rust/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T17:17:39Z'
-  daily_downloads: 89
+  last_scrape_at: '2026-12-24T00:15:06Z'
+  daily_downloads: 92
   downloads_basis: lifetime
 - name: tree-haver
   description: Tree substrate and binary location contracts for Structured Merge
@@ -3841,14 +3841,14 @@
   github_stars: 1
   last_commit_on: 2026/12/06
   status: archived
-  total_downloads: 9653
-  release_downloads: 2997
+  total_downloads: 9940
+  release_downloads: 3251
   release_date: 2026/12/10
   licenses:
   - MIT
   license_url: https://github.com/structuredmerge/structuredmerge-rust/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T17:17:42Z'
-  daily_downloads: 98
+  last_scrape_at: '2026-12-24T00:15:08Z'
+  daily_downloads: 101
   downloads_basis: lifetime
 - name: typescript-merge
   description: TypeScript syntax merge helpers for Structured Merge
@@ -3877,14 +3877,14 @@
   github_stars: 1
   last_commit_on: 2026/12/06
   status: archived
-  total_downloads: 8032
-  release_downloads: 3055
+  total_downloads: 8152
+  release_downloads: 3168
   release_date: 2026/12/10
   licenses:
   - MIT
   license_url: https://github.com/structuredmerge/structuredmerge-rust/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:24:41Z'
-  daily_downloads: 89
+  last_scrape_at: '2026-12-24T00:15:11Z'
+  daily_downloads: 91
   downloads_basis: lifetime
 - name: yaml-merge
   description: YAML merge helpers for Structured Merge
@@ -3913,14 +3913,14 @@
   github_stars: 1
   last_commit_on: 2026/12/06
   status: archived
-  total_downloads: 8147
-  release_downloads: 3057
+  total_downloads: 8268
+  release_downloads: 3171
   release_date: 2026/12/10
   licenses:
   - MIT
   license_url: https://github.com/structuredmerge/structuredmerge-rust/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:24:43Z'
-  daily_downloads: 90
+  last_scrape_at: '2026-12-24T00:15:13Z'
+  daily_downloads: 91
   downloads_basis: lifetime
 - name: yaml-serde-merge
   description: yaml-serde merge helpers for Structured Merge
@@ -3955,7 +3955,7 @@
   licenses:
   - MIT
   license_url: https://github.com/structuredmerge/structuredmerge-rust/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:24:45Z'
+  last_scrape_at: '2026-12-24T00:15:16Z'
   daily_downloads: 0
   downloads_basis: lifetime
 - name: structuredmerge-zip-merge
@@ -3992,7 +3992,7 @@
   licenses:
   - MIT
   license_url: https://github.com/structuredmerge/structuredmerge-rust/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:24:46Z'
+  last_scrape_at: '2026-12-24T00:15:18Z'
   daily_downloads: 0
   downloads_basis: lifetime
 - name: github.com/structuredmerge/structuredmerge-go
@@ -4026,7 +4026,7 @@
   - AGPL-3.0-only
   - PolyForm-Small-Business-1.0.0
   license_url: https://github.com/structuredmerge/structuredmerge-go/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:24:50Z'
+  last_scrape_at: '2026-12-24T00:15:21Z'
 - name: ast-crispr
   description: "\U0001F9EC A thin structural edit tool layer over ast-merge structured-edit
     contracts."
@@ -4048,15 +4048,15 @@
   docs_site: https://www.rubydoc.info/gems/ast-crispr/7.1.15
   licenses:
   - MIT
-  total_downloads: 30236
+  total_downloads: 30421
   daily_downloads: 405
-  release_downloads: 265
+  release_downloads: 348
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/22
+  last_commit_on: 2026/12/23
   status: active
   license_url: https://github.com/structuredmerge/structuredmerge-ruby/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:24:52Z'
+  last_scrape_at: '2026-12-24T00:15:24Z'
   theme: family
   family_id: smorg-rb
   family_position: 26
@@ -4081,15 +4081,15 @@
   docs_site: https://www.rubydoc.info/gems/ast-crispr-ruby-prism/7.1.15
   licenses:
   - MIT
-  total_downloads: 28080
+  total_downloads: 28257
   daily_downloads: 366
-  release_downloads: 248
+  release_downloads: 322
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/22
+  last_commit_on: 2026/12/23
   status: active
   license_url: https://github.com/structuredmerge/structuredmerge-ruby/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:24:54Z'
+  last_scrape_at: '2026-12-24T00:15:26Z'
   theme: family
   family_id: smorg-rb
   family_position: 28
@@ -4114,15 +4114,15 @@
   docs_site: https://www.rubydoc.info/gems/ast-crispr-markdown-markly/7.1.15
   licenses:
   - MIT
-  total_downloads: 29825
+  total_downloads: 30008
   daily_downloads: 402
-  release_downloads: 251
+  release_downloads: 333
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/22
+  last_commit_on: 2026/12/23
   status: active
   license_url: https://github.com/structuredmerge/structuredmerge-ruby/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:25:00Z'
+  last_scrape_at: '2026-12-24T00:15:32Z'
   theme: family
   family_id: smorg-rb
   family_position: 27
@@ -4146,15 +4146,15 @@
   docs_site: https://www.rubydoc.info/gems/ast-merge-git/7.1.15
   licenses:
   - MIT
-  total_downloads: 9942
+  total_downloads: 10007
   daily_downloads: 121
-  release_downloads: 138
+  release_downloads: 151
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/22
+  last_commit_on: 2026/12/23
   status: active
   license_url: https://github.com/structuredmerge/structuredmerge-ruby/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:25:02Z'
+  last_scrape_at: '2026-12-24T00:15:34Z'
   theme: family
   family_id: smorg-rb
   family_position: 31
@@ -4179,15 +4179,15 @@
   docs_site: https://www.rubydoc.info/gems/html-merge/7.1.15
   licenses:
   - MIT
-  total_downloads: 9725
+  total_downloads: 9791
   daily_downloads: 122
-  release_downloads: 133
+  release_downloads: 146
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/22
+  last_commit_on: 2026/12/23
   status: active
   license_url: https://github.com/structuredmerge/structuredmerge-ruby/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:25:04Z'
+  last_scrape_at: '2026-12-24T00:15:36Z'
   theme: family
   family_id: smorg-rb
   family_position: 33
@@ -4212,15 +4212,15 @@
   docs_site: https://www.rubydoc.info/gems/smorg-rb/7.1.15
   licenses:
   - MIT
-  total_downloads: 10016
+  total_downloads: 10082
   daily_downloads: 116
-  release_downloads: 134
+  release_downloads: 149
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/22
+  last_commit_on: 2026/12/23
   status: active
   license_url: https://github.com/structuredmerge/structuredmerge-ruby/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:25:06Z'
+  last_scrape_at: '2026-12-24T00:15:38Z'
   theme: family
   family_id: smorg-rb
   family_position: 34
@@ -4249,15 +4249,15 @@
   docs_site: https://www.rubydoc.info/gems/kettle-jem-appraisals/0.1.7
   licenses:
   - AGPL-3.0-only
-  total_downloads: 6290
+  total_downloads: 6319
   daily_downloads: 44
-  release_downloads: 281
+  release_downloads: 285
   release_date: 2026/12/06
   github_stars: 3
   last_commit_on: 2026/12/14
   status: active
   license_url: https://github.com/appraisal-rb/kettle-jem-appraisals/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:25:09Z'
+  last_scrape_at: '2026-12-24T00:15:41Z'
   theme: family
   family_id: kettle-dev-family
   family_position: 12
@@ -4284,15 +4284,15 @@
   docs_site: https://www.rubydoc.info/gems/rubocop-lts-ruby/0.1.6
   licenses:
   - MIT
-  total_downloads: 66011
+  total_downloads: 66773
   daily_downloads: 852
-  release_downloads: 40770
+  release_downloads: 41528
   release_date: 2026/10/22
   github_stars: 2
   last_commit_on: 2026/12/14
   status: active
   license_url: https://github.com/rubocop-lts/rubocop-lts-ruby/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:25:12Z'
+  last_scrape_at: '2026-12-24T00:15:44Z'
   theme: family
   family_id: rubocop-lts
   family_position: 17
@@ -4317,15 +4317,15 @@
   docs_site: https://www.rubydoc.info/gems/kettle-changelog/1.0.13
   licenses:
   - AGPL-3.0-only
-  total_downloads: 53877
+  total_downloads: 54570
   daily_downloads: 810
-  release_downloads: 2380
+  release_downloads: 3043
   release_date: 2026/12/15
   github_stars: 3
   last_commit_on: 2026/12/15
   status: active
   license_url: https://github.com/kettle-dev/kettle-changelog/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:25:15Z'
+  last_scrape_at: '2026-12-24T00:15:47Z'
   theme: family
   family_id: kettle-dev-family
   family_position: 11
@@ -4354,15 +4354,15 @@
   docs_site: https://www.rubydoc.info/gems/kettle-paths/0.1.1
   licenses:
   - MIT
-  total_downloads: 3345
+  total_downloads: 3347
   daily_downloads: 82
-  release_downloads: 188
+  release_downloads: 189
   release_date: 2026/12/15
   github_stars: 3
   last_commit_on: 2026/12/15
   status: active
   license_url: https://github.com/kettle-dev/kettle-paths/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:25:18Z'
+  last_scrape_at: '2026-12-24T00:15:50Z'
   theme: family
   family_id: kettle-dev-family
   family_position: 13
@@ -4390,15 +4390,15 @@
   docs_site: https://www.rubydoc.info/gems/runtime_groups/0.1.3
   licenses:
   - MIT
-  total_downloads: 84457
+  total_downloads: 85570
   daily_downloads: 1616
-  release_downloads: 22858
+  release_downloads: 23964
   release_date: 2026/12/06
   github_stars: 2
-  last_commit_on: 2026/12/14
+  last_commit_on: 2026/12/23
   status: active
   license_url: https://github.com/galtzo-floss/runtime_groups/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:25:23Z'
+  last_scrape_at: '2026-12-24T00:15:55Z'
   theme: family
   family_id: kettle-dev-family
   family_position: 14
@@ -4457,15 +4457,15 @@
   docs_site: https://www.rubydoc.info/gems/ast-crispr-toml/7.1.15
   licenses:
   - MIT
-  total_downloads: 15411
+  total_downloads: 15557
   daily_downloads: 306
-  release_downloads: 235
+  release_downloads: 309
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/22
+  last_commit_on: 2026/12/23
   status: active
   license_url: https://github.com/structuredmerge/structuredmerge-ruby/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:25:26Z'
+  last_scrape_at: '2026-12-24T00:15:57Z'
   theme: family
   family_id: smorg-rb
   family_position: 29
@@ -4490,15 +4490,15 @@
   docs_site: https://www.rubydoc.info/gems/config-merge/7.1.15
   licenses:
   - MIT
-  total_downloads: 3650
+  total_downloads: 3693
   daily_downloads: 93
-  release_downloads: 127
+  release_downloads: 141
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/22
+  last_commit_on: 2026/12/23
   status: active
   license_url: https://github.com/structuredmerge/structuredmerge-ruby/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:25:28Z'
+  last_scrape_at: '2026-12-24T00:15:59Z'
   theme: family
   family_id: smorg-rb
   family_position: 32
@@ -4522,15 +4522,15 @@
   docs_site: https://www.rubydoc.info/gems/ast-crispr-yaml-psych/7.1.15
   licenses:
   - MIT
-  total_downloads: 3762
+  total_downloads: 3825
   daily_downloads: 92
-  release_downloads: 123
+  release_downloads: 138
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/22
+  last_commit_on: 2026/12/23
   status: active
   license_url: https://github.com/structuredmerge/structuredmerge-ruby/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-22T22:25:30Z'
+  last_scrape_at: '2026-12-24T00:16:01Z'
   theme: family
   family_id: smorg-rb
   family_position: 30
@@ -4555,16 +4555,16 @@
   docs_site:
   status: active
   github_stars: 102
-  total_downloads: 13637
-  daily_downloads: 37
-  release_downloads: 1
+  total_downloads: 13639
+  daily_downloads: 36
+  release_downloads: 0
   downloads_basis: lifetime
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/alef/blob/main/LICENSE
-  release_date: 2026/12/22
-  last_commit_on: 2026/12/22
-  last_scrape_at: '2026-12-22T22:26:00Z'
+  release_date: 2026/12/23
+  last_commit_on: 2026/12/23
+  last_scrape_at: '2026-12-24T00:16:36Z'
   first_commit_by_person: https://github.com/xberg-io/alef/commit/166e0daad4d0078235f4ccf8c82f95fde3e8b938
   first_commit_by_person_on: 2026/07/21
 - name: tree-sitter-language-pack
@@ -4634,7 +4634,7 @@
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
   release_date: 2026/12/12
   last_commit_on: 2026/12/16
-  last_scrape_at: '2026-12-22T22:26:08Z'
+  last_scrape_at: '2026-12-24T00:16:45Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -4696,15 +4696,15 @@
   docs_site:
   status: active
   github_stars: 503
-  total_downloads: 93990
-  daily_downloads: 1182
+  total_downloads: 97770
+  daily_downloads: 1256
   downloads_basis: 18mo
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
   release_date: 2026/12/12
   last_commit_on: 2026/12/16
-  last_scrape_at: '2026-12-22T22:26:17Z'
+  last_scrape_at: '2026-12-24T00:16:55Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -4731,15 +4731,15 @@
   docs_site:
   status: active
   github_stars: 503
-  total_downloads: 16045
-  daily_downloads: 131
+  total_downloads: 16088
+  daily_downloads: 120
   downloads_basis: 18mo
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
   release_date: 2026/12/12
   last_commit_on: 2026/12/16
-  last_scrape_at: '2026-12-22T22:26:26Z'
+  last_scrape_at: '2026-12-24T00:17:04Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -4765,16 +4765,16 @@
   docs_site:
   status: active
   github_stars: 503
-  total_downloads: 260513
+  total_downloads: 261710
   daily_downloads: 2465
-  release_downloads: 320
+  release_downloads: 326
   minimum_version: '3.3'
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
   release_date: 2026/12/12
   last_commit_on: 2026/12/16
-  last_scrape_at: '2026-12-22T22:26:29Z'
+  last_scrape_at: '2026-12-24T00:17:07Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -4801,15 +4801,15 @@
   docs_site:
   status: active
   github_stars: 503
-  total_downloads: 16512
-  daily_downloads: 96
+  total_downloads: 16519
+  daily_downloads: 95
   downloads_basis: lifetime
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
   release_date: 2026/12/12
   last_commit_on: 2026/12/16
-  last_scrape_at: '2026-12-22T22:26:37Z'
+  last_scrape_at: '2026-12-24T00:17:16Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -4844,7 +4844,7 @@
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
   release_date: 2026/12/12
   last_commit_on: 2026/12/16
-  last_scrape_at: '2026-12-22T22:26:46Z'
+  last_scrape_at: '2026-12-24T00:17:24Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -4871,14 +4871,14 @@
   docs_site:
   status: active
   github_stars: 503
-  total_downloads: 16162
+  total_downloads: 16164
   downloads_basis: lifetime
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
   release_date: 2026/12/12
   last_commit_on: 2026/12/16
-  last_scrape_at: '2026-12-22T22:26:54Z'
+  last_scrape_at: '2026-12-24T00:17:33Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
