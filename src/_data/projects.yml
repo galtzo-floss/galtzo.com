@@ -891,13 +891,13 @@
   - ruby
   docs_site:
   github_stars: 612
-  total_downloads: 14068936
+  total_downloads: 14075232
   daily_downloads: 11098
-  release_downloads: 34119
+  release_downloads: 35603
   release_date: 2026/11/30
   last_commit_on: 2026/11/30
   status: active
-  last_scrape_at: '2026-12-23T10:44:55Z'
+  last_scrape_at: '2026-12-24T02:57:38Z'
   theme: family
   family_id: rails-family
   family_position: 1
@@ -983,13 +983,13 @@
   github_stars: 509
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 7282298
+  total_downloads: 7288114
   daily_downloads: 7982
-  release_downloads: 5823
+  release_downloads: 6158
   release_date: 2026/12/06
-  last_commit_on: 2026/12/23
+  last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-23T10:44:59Z'
+  last_scrape_at: '2026-12-24T02:57:42Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/flag_shih_tzu/blob/main/LICENSE
@@ -1068,13 +1068,13 @@
   - ruby
   docs_site:
   github_stars: 94
-  total_downloads: 3002556
+  total_downloads: 3003764
   daily_downloads: 737
-  release_downloads: 8468
+  release_downloads: 9362
   release_date: 2026/12/06
-  last_commit_on: 2026/12/14
+  last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-23T10:45:02Z'
+  last_scrape_at: '2026-12-24T02:57:44Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/gem_bench/blob/main/LICENSE.md
@@ -2018,13 +2018,13 @@
   - test
   docs_site:
   github_stars: 167
-  total_downloads: 498709200
+  total_downloads: 498918404
   daily_downloads: 275035
-  release_downloads: 317081458
+  release_downloads: 317283872
   release_date: 2021/11/07
   last_commit_on: 2025/06/08
   status: stale
-  last_scrape_at: '2026-12-23T10:44:50Z'
+  last_scrape_at: '2026-12-24T02:57:32Z'
   theme: family
   family_id: miscellaneous
   family_position: 11
@@ -3581,13 +3581,13 @@
   - ruby
   docs_site:
   github_stars: 382
-  total_downloads: 1790355
+  total_downloads: 1790885
   daily_downloads: 556
-  release_downloads: 1398332
+  release_downloads: 1398816
   release_date: 2017/08/01
   last_commit_on: 2025/08/18
   status: stale
-  last_scrape_at: '2026-12-23T10:44:52Z'
+  last_scrape_at: '2026-12-24T02:57:35Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/seed_migration/blob/main/LICENSE.txt
@@ -6189,14 +6189,14 @@
   - oauth
   - ruby
   docs_site: https://www.rubydoc.info/gems/auth-sanitizer/0.2.3
-  total_downloads: 24061668
+  total_downloads: 24168135
   daily_downloads: 120840
-  release_downloads: 103213
+  release_downloads: 120377
   release_date: 2026/12/16
   github_stars: 15
   last_commit_on: 2026/12/20
   status: active
-  last_scrape_at: '2026-12-23T10:44:44Z'
+  last_scrape_at: '2026-12-24T02:57:26Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/auth-sanitizer/blob/main/LICENSE.md
@@ -6515,14 +6515,14 @@
   - oauth
   - ruby
   docs_site: https://www.rubydoc.info/gems/anonymous_loader/0.1.3
-  total_downloads: 16905060
+  total_downloads: 17003735
   daily_downloads: 105526
-  release_downloads: 104043
+  release_downloads: 122958
   release_date: 2026/12/16
   github_stars: 2
   last_commit_on: 2026/12/20
   status: active
-  last_scrape_at: '2026-12-23T10:44:47Z'
+  last_scrape_at: '2026-12-24T02:57:29Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/anonymous_loader/blob/main/LICENSE.md
@@ -8814,8 +8814,8 @@
   - type: GitHub
     url: https://github.com/xberg-io/tree-sitter-language-pack
     owner: xberg-io
-    total_downloads: 14228496
-    release_downloads: 99832
+    total_downloads: 14306839
+    release_downloads: 111552
   tags:
   - parsing
   - python
@@ -8831,8 +8831,8 @@
   daily_downloads: 195131
   downloads_basis: lifetime
   release_date: 2026/12/12
-  last_commit_on: 2026/12/16
-  last_scrape_at: '2026-12-23T10:45:13Z'
+  last_commit_on: 2026/12/24
+  last_scrape_at: '2026-12-24T02:57:55Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
