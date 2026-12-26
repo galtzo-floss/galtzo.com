@@ -612,14 +612,14 @@
   tags:
   - ruby
   docs_site: https://www.rubydoc.info/gems/yard-fence/0.8.2
-  total_downloads: 51740
+  total_downloads: 51742
   daily_downloads: 785
-  release_downloads: 4326
+  release_downloads: 4328
   release_date: 2026/12/06
   github_stars: 2
   last_commit_on: 2026/12/25
   status: active
-  last_scrape_at: '2026-12-25T11:07:44Z'
+  last_scrape_at: '2026-12-26T10:39:21Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/yard-fence/blob/main/LICENSE.md
@@ -655,7 +655,7 @@
   github_stars: 3
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-25T11:07:47Z'
+  last_scrape_at: '2026-12-26T10:39:24Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/yaml-converter/blob/main/LICENSE.md
@@ -688,7 +688,7 @@
   github_stars: 3
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-25T11:07:50Z'
+  last_scrape_at: '2026-12-26T10:39:27Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/yard-yaml/blob/main/LICENSE.md
@@ -754,9 +754,9 @@
   release_downloads: 355
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/25
+  last_commit_on: 2026/12/26
   status: active
-  last_scrape_at: '2026-12-25T11:07:58Z'
+  last_scrape_at: '2026-12-26T10:39:34Z'
   theme: family
   family_id: smorg-rb
   family_position: 1
@@ -861,9 +861,9 @@
   release_downloads: 356
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/25
+  last_commit_on: 2026/12/26
   status: active
-  last_scrape_at: '2026-12-25T11:07:53Z'
+  last_scrape_at: '2026-12-26T10:39:29Z'
   theme: family
   family_id: smorg-rb
   family_position: 22
@@ -1180,7 +1180,7 @@
   github_stars: 6
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-25T11:08:01Z'
+  last_scrape_at: '2026-12-26T10:39:37Z'
   theme: family
   family_id: ast-merge
   family_position: 2
@@ -2204,14 +2204,14 @@
   - ruby
   - test
   docs_site: https://www.rubydoc.info/gems/turbo_tests2/3.2.3
-  total_downloads: 431303
+  total_downloads: 431309
   daily_downloads: 3294
-  release_downloads: 30487
+  release_downloads: 30489
   release_date: 2026/12/06
   github_stars: 16
   last_commit_on: 2026/12/25
   status: active
-  last_scrape_at: '2026-12-25T11:07:56Z'
+  last_scrape_at: '2026-12-26T10:39:32Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/turbo_tests2/blob/main/LICENSE.md
@@ -4435,7 +4435,7 @@
   release_downloads: 2431
   release_date: 2026/12/15
   last_commit_on: 2026/12/24
-  last_scrape_at: '2026-12-25T03:26:03Z'
+  last_scrape_at: '2026-12-26T10:37:11Z'
 - name: ast-crispr-toml
   description: "\U0001F9EC TOML table and dotted-key-path selectors and edit helpers
     for ast-crispr, backed by toml-merge."
