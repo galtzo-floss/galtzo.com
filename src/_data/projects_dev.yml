@@ -2167,14 +2167,14 @@
   - oauth
   - ruby
   docs_site: https://www.rubydoc.info/gems/auth-sanitizer/0.2.3
-  total_downloads: 24310834
+  total_downloads: 24346513
   daily_downloads: 121187
-  release_downloads: 151046
+  release_downloads: 160786
   release_date: 2026/12/16
   github_stars: 15
   last_commit_on: 2026/12/20
   status: active
-  last_scrape_at: '2026-12-25T15:55:23Z'
+  last_scrape_at: '2026-12-26T07:02:23Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/auth-sanitizer/blob/main/LICENSE.md
@@ -2475,14 +2475,14 @@
   - oauth
   - ruby
   docs_site: https://www.rubydoc.info/gems/anonymous_loader/0.1.3
-  total_downloads: 17142211
+  total_downloads: 17175443
   daily_downloads: 107052
-  release_downloads: 160585
+  release_downloads: 170204
   release_date: 2026/12/16
   github_stars: 2
   last_commit_on: 2026/12/20
   status: active
-  last_scrape_at: '2026-12-25T15:55:25Z'
+  last_scrape_at: '2026-12-26T07:02:25Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/anonymous_loader/blob/main/LICENSE.md
@@ -4661,15 +4661,15 @@
   docs_site:
   status: active
   github_stars: 504
-  total_downloads: 94030709
-  daily_downloads: 195852
+  total_downloads: 94163198
+  daily_downloads: 194706
   downloads_basis: lifetime
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
   release_date: 2026/12/12
-  last_commit_on: 2026/12/25
-  last_scrape_at: '2026-12-25T15:55:48Z'
+  last_commit_on: 2026/12/26
+  last_scrape_at: '2026-12-26T07:02:50Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
