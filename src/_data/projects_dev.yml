@@ -4569,7 +4569,7 @@
   first_commit_by_person_on: 2026/07/21
 - name: tree-sitter-language-pack
   description: Core library for tree-sitter language pack - provides compiled parsers
-    for 426 languages
+    for 461 languages
   description_source: registry
   language: Rust
   ecosystem: cargo
@@ -4589,16 +4589,16 @@
   docs_site:
   status: active
   github_stars: 504
-  total_downloads: 442912
-  daily_downloads: 2932
-  release_downloads: 24893
+  total_downloads: 444386
+  daily_downloads: 2931
+  release_downloads: 16
   downloads_basis: lifetime
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
-  release_date: 2026/12/12
-  last_commit_on: 2026/12/26
-  last_scrape_at: '2026-12-26T18:43:32Z'
+  release_date: 2026/12/27
+  last_commit_on: 2026/12/27
+  last_scrape_at: '2026-12-27T07:53:06Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
