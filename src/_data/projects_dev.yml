@@ -4589,16 +4589,16 @@
   docs_site:
   status: active
   github_stars: 504
-  total_downloads: 444386
-  daily_downloads: 2931
-  release_downloads: 16
+  total_downloads: 445576
+  daily_downloads: 2944
+  release_downloads: 191
   downloads_basis: lifetime
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
   release_date: 2026/12/27
   last_commit_on: 2026/12/27
-  last_scrape_at: '2026-12-27T07:53:06Z'
+  last_scrape_at: '2026-12-27T23:06:33Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
