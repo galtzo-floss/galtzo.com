@@ -4435,7 +4435,7 @@
   release_downloads: 3780
   release_date: 2026/12/15
   last_commit_on: 2026/12/24
-  last_scrape_at: '2026-12-27T06:33:07Z'
+  last_scrape_at: '2026-12-28T12:26:03Z'
 - name: ast-crispr-toml
   description: "\U0001F9EC TOML table and dotted-key-path selectors and edit helpers
     for ast-crispr, backed by toml-merge."
