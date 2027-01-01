@@ -21,9 +21,9 @@
   - ruby
   docs_site:
   github_stars: 8
-  total_downloads: 4967
+  total_downloads: 4978
   daily_downloads: 18
-  release_downloads: 246
+  release_downloads: 255
   release_date: 2026/12/06
   last_commit_on: 2026/12/27
   status: active
@@ -64,9 +64,9 @@
   github_stars: 12
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 64511
+  total_downloads: 64514
   daily_downloads: 46
-  release_downloads: 308
+  release_downloads: 309
   release_date: 2026/12/06
   last_commit_on: 2026/12/27
   status: active
@@ -99,9 +99,9 @@
   - ruby
   docs_site:
   github_stars: 13
-  total_downloads: 327043
-  daily_downloads: 101
-  release_downloads: 265559
+  total_downloads: 327197
+  daily_downloads: 105
+  release_downloads: 265713
   release_date: 2024/09/18
   last_commit_on: 2026/01/17
   status: active
@@ -182,9 +182,9 @@
   github_stars: 24
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 366501
-  daily_downloads: 1779
-  release_downloads: 37771
+  total_downloads: 367499
+  daily_downloads: 1859
+  release_downloads: 38711
   release_date: 2026/12/06
   last_commit_on: 2026/12/14
   status: active
@@ -217,9 +217,9 @@
   - shell
   docs_site:
   github_stars: 16
-  total_downloads: 40620
+  total_downloads: 40635
   daily_downloads: 21
-  release_downloads: 3616
+  release_downloads: 3617
   release_date: 2018/09/04
   last_commit_on: 2026/01/17
   status: active
@@ -251,9 +251,9 @@
   - ruby
   docs_site:
   github_stars: 9
-  total_downloads: 11685
+  total_downloads: 11686
   daily_downloads: 6
-  release_downloads: 6573
+  release_downloads: 6574
   release_date: 2010/06/22
   last_commit_on: 2026/01/22
   status: active
@@ -574,9 +574,9 @@
   - rails
   - ruby
   docs_site: https://www.rubydoc.info/gems/cacheable_flash/1.0.0
-  total_downloads: 483743
+  total_downloads: 483773
   daily_downloads: 71
-  release_downloads: 194754
+  release_downloads: 194774
   release_date: 2017/04/11
   github_stars: 101
   last_commit_on: 2020/11/15
@@ -612,9 +612,9 @@
   tags:
   - ruby
   docs_site: https://www.rubydoc.info/gems/yard-fence/0.8.2
-  total_downloads: 56327
-  daily_downloads: 749
-  release_downloads: 8375
+  total_downloads: 56557
+  daily_downloads: 792
+  release_downloads: 8586
   release_date: 2026/12/06
   github_stars: 2
   last_commit_on: 2026/12/28
@@ -648,9 +648,9 @@
   tags:
   - ruby
   docs_site: https://www.rubydoc.info/gems/yaml-converter/0.1.0
-  total_downloads: 52651
-  daily_downloads: 719
-  release_downloads: 17808
+  total_downloads: 52881
+  daily_downloads: 762
+  release_downloads: 18018
   release_date: 2026/12/06
   github_stars: 3
   last_commit_on: 2026/12/24
@@ -681,9 +681,9 @@
   tags:
   - ruby
   docs_site: https://www.rubydoc.info/gems/yard-yaml/0.1.0
-  total_downloads: 41465
-  daily_downloads: 572
-  release_downloads: 24761
+  total_downloads: 41681
+  daily_downloads: 617
+  release_downloads: 24962
   release_date: 2026/09/12
   github_stars: 3
   last_commit_on: 2026/12/24
@@ -714,7 +714,7 @@
   - test
   docs_site: https://www.rubydoc.info/gems/prism-merge/2.0.4
   total_downloads: 35963
-  daily_downloads: 361
+  daily_downloads: 353
   release_downloads: 493
   release_date: 2026/12/14
   github_stars: 21
@@ -749,9 +749,9 @@
   - structuredmerge
   - test
   docs_site: https://www.rubydoc.info/gems/ast-merge/4.0.6
-  total_downloads: 54744
-  daily_downloads: 443
-  release_downloads: 709
+  total_downloads: 54758
+  daily_downloads: 432
+  release_downloads: 717
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/31
@@ -784,9 +784,9 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/dotenv-merge/1.0.3
-  total_downloads: 34798
-  daily_downloads: 338
-  release_downloads: 518
+  total_downloads: 34807
+  daily_downloads: 330
+  release_downloads: 525
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/31
@@ -820,7 +820,7 @@
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/rbs-merge/2.0.0
   total_downloads: 31742
-  daily_downloads: 331
+  daily_downloads: 322
   release_downloads: 495
   release_date: 2026/12/14
   github_stars: 21
@@ -856,9 +856,9 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/tree_haver/5.0.5
-  total_downloads: 54627
-  daily_downloads: 486
-  release_downloads: 709
+  total_downloads: 54643
+  daily_downloads: 474
+  release_downloads: 715
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/31
@@ -892,7 +892,7 @@
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/toml-merge/2.0.1
   total_downloads: 36292
-  daily_downloads: 334
+  daily_downloads: 324
   release_downloads: 480
   release_date: 2026/12/14
   github_stars: 21
@@ -926,9 +926,9 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/bash-merge/2.0.6
-  total_downloads: 35290
-  daily_downloads: 345
-  release_downloads: 475
+  total_downloads: 35295
+  daily_downloads: 336
+  release_downloads: 478
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/31
@@ -961,9 +961,9 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/json-merge/1.1.2
-  total_downloads: 32496
-  daily_downloads: 336
-  release_downloads: 486
+  total_downloads: 32502
+  daily_downloads: 325
+  release_downloads: 489
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/31
@@ -996,9 +996,9 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/markdown-merge/1.0.3
-  total_downloads: 33968
-  daily_downloads: 378
-  release_downloads: 614
+  total_downloads: 33970
+  daily_downloads: 365
+  release_downloads: 616
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2027/01/01
@@ -1067,9 +1067,9 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/commonmarker-merge/1.0.1
-  total_downloads: 14601
-  daily_downloads: 125
-  release_downloads: 190
+  total_downloads: 14603
+  daily_downloads: 127
+  release_downloads: 192
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/31
@@ -1102,7 +1102,7 @@
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/psych-merge/1.0.0
   total_downloads: 29839
-  daily_downloads: 330
+  daily_downloads: 319
   release_downloads: 497
   release_date: 2026/12/14
   github_stars: 21
@@ -1136,9 +1136,9 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/markly-merge/1.0.0
-  total_downloads: 32049
-  daily_downloads: 346
-  release_downloads: 605
+  total_downloads: 32051
+  daily_downloads: 354
+  release_downloads: 607
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2027/01/01
@@ -1173,9 +1173,9 @@
   - ruby
   - test
   docs_site: https://www.rubydoc.info/gems/token-resolver/1.0.2
-  total_downloads: 71734
-  daily_downloads: 923
-  release_downloads: 7011
+  total_downloads: 71964
+  daily_downloads: 949
+  release_downloads: 7232
   release_date: 2026/12/15
   github_stars: 6
   last_commit_on: 2026/12/24
@@ -1210,9 +1210,9 @@
   - sbom
   funding_sites: []
   docs_site: https://www.rubydoc.info/gems/cyclonedx-ruby/1.1.0
-  total_downloads: 306630
-  daily_downloads: 645
-  release_downloads: 306630
+  total_downloads: 306636
+  daily_downloads: 624
+  release_downloads: 306636
   release_date: 2019/07/13
   github_stars: 37
   last_commit_on: 2026/07/23
@@ -1278,9 +1278,9 @@
   - rust
   funding_sites: []
   docs_site:
-  total_downloads: 39328790
-  daily_downloads: 27847
-  release_downloads: 1486149
+  total_downloads: 39329900
+  daily_downloads: 29146
+  release_downloads: 1487079
   release_date: 2026/08/21
   github_stars: 322
   last_commit_on: 2026/12/07
@@ -1427,7 +1427,7 @@
   funding_sites: []
   docs_site: https://faveod.github.io/ruby-tree-sitter/
   total_downloads: 225692
-  daily_downloads: 305
+  daily_downloads: 307
   release_downloads: 844
   release_date: 2026/04/30
   github_stars: 76
@@ -1460,9 +1460,9 @@
   - serialization
   funding_sites: []
   docs_site: https://www.mongodb.com/docs/ruby-driver/current/tutorials/bson-v4/
-  total_downloads: 122339763
-  daily_downloads: 35828
-  release_downloads: 337446
+  total_downloads: 122340519
+  daily_downloads: 36813
+  release_downloads: 337688
   release_date: 2026/11/25
   github_stars: 81
   last_commit_on: 2026/12/21
@@ -1493,9 +1493,9 @@
   - serialization
   funding_sites: []
   docs_site:
-  total_downloads: 896930046
-  daily_downloads: 686363
-  release_downloads: 1647686
+  total_downloads: 896948065
+  daily_downloads: 705923
+  release_downloads: 1657350
   release_date: 2026/12/15
   github_stars: 182
   last_commit_on: 2026/12/31
@@ -1526,9 +1526,9 @@
   - ruby
   funding_sites: []
   docs_site:
-  total_downloads: 4136049585
-  daily_downloads: 3502266
-  release_downloads: 1134616
+  total_downloads: 4136054794
+  daily_downloads: 3580399
+  release_downloads: 1135008
   release_date: 2026/12/09
   github_stars: 4008
   last_commit_on: 2027/01/01
@@ -1559,9 +1559,9 @@
   - ruby
   funding_sites: []
   docs_site: https://www.rubydoc.info/gems/hashie
-  total_downloads: 516161586
-  daily_downloads: 242780
-  release_downloads: 318722
+  total_downloads: 516166355
+  daily_downloads: 249465
+  release_downloads: 319585
   release_date: 2026/11/11
   github_stars: 3038
   last_commit_on: 2026/12/29
@@ -1594,9 +1594,9 @@
   - ruby
   funding_sites: []
   docs_site: https://api.rubyonrails.org/v8.1.2/
-  total_downloads: 839838306
-  daily_downloads: 439112
-  release_downloads: 13174601
+  total_downloads: 839855436
+  daily_downloads: 451818
+  release_downloads: 13183054
   release_date: 2026/11/04
   github_stars: 59319
   last_commit_on: 2027/01/01
@@ -1706,7 +1706,7 @@
   - ruby
   docs_site: https://www.rubydoc.info/gems/nomono/1.1.1
   total_downloads: 66260
-  daily_downloads: 903
+  daily_downloads: 969
   release_downloads: 6661
   release_date: 2026/12/15
   github_stars: 3
@@ -1736,7 +1736,7 @@
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/ast-template/7.0.0
   total_downloads: 23045
-  daily_downloads: 333
+  daily_downloads: 323
   release_downloads: 508
   release_date: 2026/12/17
   github_stars: 21
@@ -1769,7 +1769,7 @@
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/plain-merge/7.0.0
   total_downloads: 28513
-  daily_downloads: 330
+  daily_downloads: 319
   release_downloads: 473
   release_date: 2026/12/17
   github_stars: 21
@@ -1806,7 +1806,7 @@
   last_commit_on: 2027/01/01
   status: active
   total_downloads: 33350
-  daily_downloads: 331
+  daily_downloads: 320
   release_downloads: 497
   last_scrape_at: '2027-01-01T10:14:12Z'
   theme: family
@@ -1833,8 +1833,8 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/ruby-merge/7.0.0
-  total_downloads: 32619
-  daily_downloads: 330
+  total_downloads: 32620
+  daily_downloads: 320
   release_downloads: 486
   release_date: 2026/12/17
   github_stars: 21
@@ -1867,7 +1867,7 @@
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/go-merge/7.0.0
   total_downloads: 8386
-  daily_downloads: 120
+  daily_downloads: 121
   release_downloads: 183
   release_date: 2026/12/17
   github_stars: 21
@@ -1900,7 +1900,7 @@
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/rust-merge/7.0.0
   total_downloads: 8356
-  daily_downloads: 120
+  daily_downloads: 121
   release_downloads: 188
   release_date: 2026/12/17
   github_stars: 21
@@ -1966,7 +1966,7 @@
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/binary-merge/7.0.0
   total_downloads: 8282
-  daily_downloads: 115
+  daily_downloads: 116
   release_downloads: 198
   release_date: 2026/12/17
   github_stars: 21
@@ -1999,7 +1999,7 @@
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/zip-merge/7.0.0
   total_downloads: 8256
-  daily_downloads: 115
+  daily_downloads: 116
   release_downloads: 190
   release_date: 2026/12/17
   github_stars: 21
@@ -2031,7 +2031,7 @@
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/citrus-toml-merge/7.0.0
   total_downloads: 28581
-  daily_downloads: 325
+  daily_downloads: 316
   release_downloads: 487
   release_date: 2026/12/17
   github_stars: 21
@@ -2097,7 +2097,7 @@
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/kramdown-merge/7.0.0
   total_downloads: 13620
-  daily_downloads: 116
+  daily_downloads: 119
   release_downloads: 186
   release_date: 2026/12/17
   github_stars: 21
@@ -2131,8 +2131,8 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/kettle-jem/7.0.0
-  total_downloads: 45920
-  daily_downloads: 375
+  total_downloads: 45921
+  daily_downloads: 368
   release_downloads: 473
   release_date: 2026/12/17
   github_stars: 21
@@ -2167,9 +2167,9 @@
   - oauth
   - ruby
   docs_site: https://www.rubydoc.info/gems/auth-sanitizer/0.2.3
-  total_downloads: 24864379
-  daily_downloads: 111173
-  release_downloads: 291680
+  total_downloads: 24865029
+  daily_downloads: 113837
+  release_downloads: 291936
   release_date: 2026/12/16
   github_stars: 15
   last_commit_on: 2026/12/20
@@ -2204,9 +2204,9 @@
   - ruby
   - test
   docs_site: https://www.rubydoc.info/gems/turbo_tests2/3.2.3
-  total_downloads: 441041
-  daily_downloads: 2979
-  release_downloads: 35900
+  total_downloads: 441721
+  daily_downloads: 3098
+  release_downloads: 36214
   release_date: 2026/12/06
   github_stars: 17
   last_commit_on: 2026/12/25
@@ -2239,7 +2239,7 @@
   - ruby
   docs_site: https://www.rubydoc.info/gems/yard-timekeeper/0.2.4
   total_downloads: 51218
-  daily_downloads: 712
+  daily_downloads: 755
   release_downloads: 17872
   release_date: 2026/12/06
   github_stars: 4
@@ -2271,8 +2271,8 @@
   - kettle
   - ruby
   docs_site: https://www.rubydoc.info/gems/kettle-drift/1.0.8
-  total_downloads: 48157
-  daily_downloads: 682
+  total_downloads: 48158
+  daily_downloads: 724
   release_downloads: 6597
   release_date: 2026/12/15
   github_stars: 3
@@ -2342,9 +2342,9 @@
   - ruby
   - test
   docs_site: https://www.rubydoc.info/gems/rubocop-lts-rspec/1.0.5
-  total_downloads: 71075
-  daily_downloads: 759
-  release_downloads: 42116
+  total_downloads: 71076
+  daily_downloads: 792
+  release_downloads: 42117
   release_date: 2026/10/22
   github_stars: 6
   last_commit_on: 2026/12/14
@@ -2375,7 +2375,7 @@
   - ruby
   docs_site: https://www.rubydoc.info/gems/appraisal2-rubocop/1.0.0
   total_downloads: 64776
-  daily_downloads: 906
+  daily_downloads: 944
   release_downloads: 20558
   release_date: 2026/12/06
   github_stars: 3
@@ -2408,7 +2408,7 @@
   - ruby
   docs_site: https://www.rubydoc.info/gems/kettle-family/1.2.11
   total_downloads: 168391
-  daily_downloads: 1401
+  daily_downloads: 1391
   release_downloads: 4873
   release_date: 2026/12/15
   github_stars: 3
@@ -2442,7 +2442,7 @@
   - test
   docs_site: https://www.rubydoc.info/gems/gem_mine/0.1.2
   total_downloads: 11860
-  daily_downloads: 117
+  daily_downloads: 111
   release_downloads: 787
   release_date: 2026/12/12
   github_stars: 3
@@ -2475,9 +2475,9 @@
   - oauth
   - ruby
   docs_site: https://www.rubydoc.info/gems/anonymous_loader/0.1.3
-  total_downloads: 17657183
-  daily_downloads: 101207
-  release_downloads: 306076
+  total_downloads: 17657772
+  daily_downloads: 103717
+  release_downloads: 306323
   release_date: 2026/12/16
   github_stars: 2
   last_commit_on: 2026/12/20
@@ -2509,9 +2509,9 @@
   - rails
   - ruby
   docs_site: https://www.rubydoc.info/gems/kettle-rb/0.1.7
-  total_downloads: 189418
-  daily_downloads: 1713
-  release_downloads: 9692
+  total_downloads: 189421
+  daily_downloads: 1790
+  release_downloads: 9694
   release_date: 2026/12/15
   github_stars: 3
   last_commit_on: 2026/12/27
@@ -2543,8 +2543,8 @@
   - ruby
   - test
   docs_site: https://www.rubydoc.info/gems/kettle-wash/0.1.2
-  total_downloads: 64902
-  daily_downloads: 822
+  total_downloads: 64903
+  daily_downloads: 882
   release_downloads: 6747
   release_date: 2026/12/15
   github_stars: 3
@@ -2579,9 +2579,9 @@
   - kettle
   - ruby
   docs_site: https://www.rubydoc.info/gems/kettle-gha-pins/0.3.3
-  total_downloads: 178558
-  daily_downloads: 1703
-  release_downloads: 9647
+  total_downloads: 178560
+  daily_downloads: 1777
+  release_downloads: 9649
   release_date: 2026/12/15
   github_stars: 3
   last_commit_on: 2026/12/24
@@ -2613,9 +2613,9 @@
   - kettle
   - ruby
   docs_site: https://www.rubydoc.info/gems/kettle-ndjson/0.1.3
-  total_downloads: 177732
-  daily_downloads: 1807
-  release_downloads: 8005
+  total_downloads: 179835
+  daily_downloads: 1886
+  release_downloads: 9893
   release_date: 2026/12/15
   github_stars: 3
   last_commit_on: 2026/12/27
@@ -4048,9 +4048,9 @@
   docs_site: https://www.rubydoc.info/gems/ast-crispr/7.1.15
   licenses:
   - MIT
-  total_downloads: 32184
-  daily_downloads: 366
-  release_downloads: 586
+  total_downloads: 32353
+  daily_downloads: 352
+  release_downloads: 621
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/30
@@ -4081,9 +4081,9 @@
   docs_site: https://www.rubydoc.info/gems/ast-crispr-ruby-prism/7.1.15
   licenses:
   - MIT
-  total_downloads: 29714
-  daily_downloads: 325
-  release_downloads: 465
+  total_downloads: 29881
+  daily_downloads: 315
+  release_downloads: 494
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/30
@@ -4114,9 +4114,9 @@
   docs_site: https://www.rubydoc.info/gems/ast-crispr-markdown-markly/7.1.15
   licenses:
   - MIT
-  total_downloads: 31823
-  daily_downloads: 364
-  release_downloads: 581
+  total_downloads: 31993
+  daily_downloads: 351
+  release_downloads: 617
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/30
@@ -4146,9 +4146,9 @@
   docs_site: https://www.rubydoc.info/gems/ast-merge-git/7.1.15
   licenses:
   - MIT
-  total_downloads: 10458
-  daily_downloads: 121
-  release_downloads: 187
+  total_downloads: 10515
+  daily_downloads: 122
+  release_downloads: 193
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/30
@@ -4179,9 +4179,9 @@
   docs_site: https://www.rubydoc.info/gems/html-merge/7.1.15
   licenses:
   - MIT
-  total_downloads: 10266
+  total_downloads: 10334
   daily_downloads: 124
-  release_downloads: 187
+  release_downloads: 194
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/30
@@ -4212,9 +4212,9 @@
   docs_site: https://www.rubydoc.info/gems/smorg-rb/7.1.15
   licenses:
   - MIT
-  total_downloads: 10312
-  daily_downloads: 105
-  release_downloads: 184
+  total_downloads: 10360
+  daily_downloads: 106
+  release_downloads: 189
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/30
@@ -4249,9 +4249,9 @@
   docs_site: https://www.rubydoc.info/gems/kettle-jem-appraisals/0.1.7
   licenses:
   - AGPL-3.0-only
-  total_downloads: 6403
-  daily_downloads: 45
-  release_downloads: 311
+  total_downloads: 6412
+  daily_downloads: 46
+  release_downloads: 314
   release_date: 2026/12/06
   github_stars: 3
   last_commit_on: 2026/12/27
@@ -4284,9 +4284,9 @@
   docs_site: https://www.rubydoc.info/gems/rubocop-lts-ruby/0.1.6
   licenses:
   - MIT
-  total_downloads: 75098
-  daily_downloads: 875
-  release_downloads: 49820
+  total_downloads: 76781
+  daily_downloads: 909
+  release_downloads: 51501
   release_date: 2026/10/22
   github_stars: 2
   last_commit_on: 2026/12/27
@@ -4317,9 +4317,9 @@
   docs_site: https://www.rubydoc.info/gems/kettle-changelog/1.0.13
   licenses:
   - AGPL-3.0-only
-  total_downloads: 62680
-  daily_downloads: 865
-  release_downloads: 5331
+  total_downloads: 64299
+  daily_downloads: 891
+  release_downloads: 6842
   release_date: 2026/12/15
   github_stars: 3
   last_commit_on: 2026/12/24
@@ -4354,9 +4354,9 @@
   docs_site: https://www.rubydoc.info/gems/kettle-paths/0.1.1
   licenses:
   - MIT
-  total_downloads: 3710
-  daily_downloads: 80
-  release_downloads: 192
+  total_downloads: 3727
+  daily_downloads: 79
+  release_downloads: 195
   release_date: 2026/12/15
   github_stars: 3
   last_commit_on: 2026/12/24
@@ -4390,9 +4390,9 @@
   docs_site: https://www.rubydoc.info/gems/runtime_groups/0.1.3
   licenses:
   - MIT
-  total_downloads: 96459
-  daily_downloads: 1500
-  release_downloads: 34757
+  total_downloads: 98410
+  daily_downloads: 1571
+  release_downloads: 36698
   release_date: 2026/12/06
   github_stars: 2
   last_commit_on: 2026/12/25
@@ -4430,9 +4430,9 @@
   family_id: kettle-dev-family
   family_position: 15
   github_stars: 3
-  total_downloads: 36957
-  daily_downloads: 791
-  release_downloads: 6276
+  total_downloads: 37444
+  daily_downloads: 827
+  release_downloads: 6735
   release_date: 2026/12/15
   last_commit_on: 2026/12/24
   last_scrape_at: '2026-12-31T21:36:56Z'
@@ -4457,9 +4457,9 @@
   docs_site: https://www.rubydoc.info/gems/ast-crispr-toml/7.1.15
   licenses:
   - MIT
-  total_downloads: 16804
-  daily_downloads: 270
-  release_downloads: 368
+  total_downloads: 16957
+  daily_downloads: 262
+  release_downloads: 400
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/30
@@ -4490,9 +4490,9 @@
   docs_site: https://www.rubydoc.info/gems/config-merge/7.1.15
   licenses:
   - MIT
-  total_downloads: 4137
-  daily_downloads: 95
-  release_downloads: 183
+  total_downloads: 4176
+  daily_downloads: 97
+  release_downloads: 189
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/30
@@ -4522,9 +4522,9 @@
   docs_site: https://www.rubydoc.info/gems/ast-crispr-yaml-psych/7.1.15
   licenses:
   - MIT
-  total_downloads: 4558
-  daily_downloads: 106
-  release_downloads: 350
+  total_downloads: 4618
+  daily_downloads: 107
+  release_downloads: 376
   release_date: 2026/12/14
   github_stars: 21
   last_commit_on: 2026/12/30
@@ -4765,9 +4765,9 @@
   docs_site:
   status: active
   github_stars: 506
-  total_downloads: 277037
-  daily_downloads: 2346
-  release_downloads: 189
+  total_downloads: 278408
+  daily_downloads: 2495
+  release_downloads: 200
   minimum_version: '3.3'
   licenses:
   - MIT
